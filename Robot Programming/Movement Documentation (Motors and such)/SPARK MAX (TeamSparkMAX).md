@@ -4,9 +4,8 @@ Motors:
 
 - NEO
 
-| Voltage Compensation | motor.enableVoltageCompensation(voltage); |
+| Voltage Compensation | motor.enableVoltageCompensation(double voltage); |
 | --- | --- |
-| Invert |  |
-| Follow | motor.follow(motor2, true);
-motor.follow(motor2, false); |
-| Set Power | motor.set(number, “reason”); |
+| Invert | motor.setInverted(boolean isInverted); |
+| Follow | motor.follow(CANSparkMax motor2, boolean following); |
+| Set Power | motor.set(double power, String reason); |

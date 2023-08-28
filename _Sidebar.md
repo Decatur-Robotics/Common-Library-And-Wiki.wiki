@@ -38,3 +38,11 @@
 ***
 
 ## Scout Janssen
+Up to date as of SJ2, end of 2023 season
+* [Connecting to Server](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Connecting-to-Server-Interface)
+* [Pasting into Command Prompt](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Paste-into-Command-Prompt)
+* [Restarting SJ2](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Restarting-Scout-Janssen)
+* [Running SJ2 Locally](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Running-SJ2-Locally)
+* [Updating SJ2](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Updating-Scout-Janssen)
+* [Compare Stats Page](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Using-Compare-Stats-Page)
+* [Manual Competition Creation](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Using-Manual-Competition-Creation)

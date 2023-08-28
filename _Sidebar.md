@@ -1,15 +1,35 @@
 # 4026 Code Docs
 ***
+
 ## General
 ### [Git & GitHub](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/GitAndGitHub)
+* [Branching System](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Branching)
 * [How to Create Pull Requests](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Create-Pull-Requests-on-GitHub)
 * [How to Switch Branches](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Switch-Branches)
 * [Code Reviews](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Reviews)
 * [Reverting Commits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Revert-to-Previous-Github-Commit)
 ***
+
 ## Robot Code
-### Vision
+* [Setting Up New Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setting-Up-New-Projects)
+* [Autonomous](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autonomous)
+* [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
+* [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)
+* [Current Limits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Current-Limits)
+* [Network Tables](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/NetworkTables)
+* [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
+* [PID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/PID)
+* [Pneumatics](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoi)
+* [Robot.java, TeleopInit, DisabledInit](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Robot-java-(TeleopInit,-DisabledInit))
+* [Sensors](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Sensors)
+* [SetDefaultCommand](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/setDefaultCommand)
+### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
+
+### [Vision](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vision)
 * [Apriltags](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Apriltag-Vision)
 * [Camera Display on Shuffleboard](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Camera-on-Shuffleboard)
+* [Object Detection](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Object-Vision)
+* [Raspberry Pi](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Raspberry-Pi)
 ***
+
 ## Scout Janssen

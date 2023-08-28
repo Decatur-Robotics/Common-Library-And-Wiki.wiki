@@ -12,6 +12,7 @@
 
 ## Robot Code
 * [Setting Up New Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setting-Up-New-Projects)
+* [Variable Naming Conventions](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Variable-and-Type-Naming)
 * [Autonomous](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autonomous)
 * [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
 * [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)
@@ -19,12 +20,16 @@
 * [Network Tables](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/NetworkTables)
 * [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
 * [PID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/PID)
-* [Pneumatics](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoi)
+* [SysID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SysID)
+* [Pneumatics](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoi))
 * [Robot.java, TeleopInit, DisabledInit](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Robot-java-(TeleopInit,-DisabledInit))
 * [Sensors](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Sensors)
 * [SetDefaultCommand](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/setDefaultCommand)
+* [Shuffleboard Logging](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Shuffleboard-Logging)
+* [Wait for Time](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Wait-for-Time)
 ### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
-
+* [SparkMAX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SPARK-MAX-(TeamSparkMAX))
+* [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))
 ### [Vision](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vision)
 * [Apriltags](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Apriltag-Vision)
 * [Camera Display on Shuffleboard](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Camera-on-Shuffleboard)

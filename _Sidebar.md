@@ -2,7 +2,6 @@
 ***
 
 ## General
-* [What You Need to Install](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
 ### [Git & GitHub](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/GitAndGitHub)
 * [Branching System](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Branching)
 * [How to Create Pull Requests](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Create-Pull-Requests-on-GitHub)
@@ -12,6 +11,8 @@
 ***
 
 ## Robot Code
+* [What You Need to Install](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
+* [Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps)
 * [Setting Up New Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setting-Up-New-Projects)
 * [Variable Naming Conventions](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Variable-and-Type-Naming)
 * [Autonomous](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autonomous)

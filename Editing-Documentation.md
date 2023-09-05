@@ -1,0 +1,2 @@
+Open the wiki and then press new page, Once here you can create your new documentation page.
+after this, if you want the documentation to be on the sidebar you must press the edit symbol on the top of the sidebar and then scroll to the section you want to add it to, then put a star then a space, square brackets with the title of the document. then parentheses with the link to the documentation page.

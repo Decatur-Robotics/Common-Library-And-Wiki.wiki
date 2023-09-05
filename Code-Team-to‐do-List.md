@@ -1,0 +1,1 @@
+open the team of git hub then navigate to the projects tab at the top of the screen. Once you open the projects tab you can then open the team to-do list.

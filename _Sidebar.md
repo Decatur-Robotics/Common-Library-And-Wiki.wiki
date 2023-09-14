@@ -31,6 +31,7 @@
 * [SetDefaultCommand](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/setDefaultCommand)
 * [Shuffleboard Logging](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Shuffleboard-Logging)
 * [Wait for Time](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Wait-for-Time)
+* [SlewRateLimiter](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SlewRateLimiter)
 ### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
 * [SparkMAX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SPARK-MAX-(TeamSparkMAX))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))

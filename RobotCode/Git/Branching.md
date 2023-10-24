@@ -1,4 +1,4 @@
-Branching
+# Branching
 
 On GitHub, our repositories consist of multiple versions of code across the multiple iterations of it. Branches are used to organize certain shifts in time in order to keep the code base as organized as possible. 
 

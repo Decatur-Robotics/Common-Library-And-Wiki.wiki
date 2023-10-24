@@ -1,5 +1,8 @@
 # How to Create Pull Requests on GitHub
 
+We use pull requests to merge branches into dev, which also requires a code review to make sure the branch is in good working order. Make sure your branch doesn't have major issues, then follow these steps:
+<br>
+<br>
 To make a pull request, first, press the pull request tab on the top bar of your GitHub page. Second, the green “New pull request” button shown below.
 
 ![Screenshot 2023-08-08 5.31.06 PM.png](How%20to%20Create%20Pull%20Requests%20on%20GitHub%2043f42503ac0c4053bf779dc8fb3e8298/Screenshot_2023-08-08_5.31.06_PM.png)

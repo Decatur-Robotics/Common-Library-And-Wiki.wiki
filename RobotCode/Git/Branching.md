@@ -4,8 +4,8 @@ On GitHub, our repositories consist of multiple versions of code across the mult
 
 To start, all github projects have a "main" branch. When a new branch is made, it "branches" off of an existing one. 
 <br>
-<br>
 Ex: we could make a "dev" branch that starts off with all of the code from "main", the update it separately from "main"
+<br>
 <br>
 Developing on several branches needs to be for a purpose, so we organize our types of branches as follows. 
 We use 4 types of branches:

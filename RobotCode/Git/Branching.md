@@ -1,4 +1,4 @@
-# Branching
+Branching
 
 We use 4 types of branches:
  -Main/Master: This is for finalized, tested code

@@ -6,7 +6,7 @@ To start, all github projects have a "main" branch. When a new branch is made, i
 
 Ex: we could make a "dev" branch that starts off with all of the code from "main", the update it separately from "main"
 
-Developing on several branches needs to be for a purpose, so we organize our types of branches as follows:
+Developing on several branches needs to be for a purpose, so we organize our types of branches as follows. 
 We use 4 types of branches:
 1. Main/Master: This is for finalized, tested code
 2. Dev: Where we test code

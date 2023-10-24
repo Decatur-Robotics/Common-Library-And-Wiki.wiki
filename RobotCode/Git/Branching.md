@@ -3,8 +3,6 @@ Branching
 On GitHub, our repositories consist of multiple versions of code across the multiple iterations of it. Branches are used to organize certain shifts in time in order to keep the code base as organized as possible. 
 
 To start, all github projects have a "main" branch. When a new branch is made, it "branches" off of an existing one. 
-
-
 Ex: we could make a "dev" branch that starts off with all of the code from "main"
 
 We use 4 types of branches:

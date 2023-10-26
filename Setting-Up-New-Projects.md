@@ -1,0 +1,40 @@
+# Setting Up New Projects
+
+Previously, making a new project involved making an empty template, copying several files from older projects, and asking veterans for a lot of help. With the Common Library, we hope to resolve these issues by streamlining the process as much as possible. 
+
+To make a new project with Common Lib, fork the [Common Library repository](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki) 
+by clicking "make a new fork" under the dropdown menu. 
+* Set the owner to "Decatur-High-GlobalDynamics"
+* The name depends on what this repo is for, for competition robots stick to the naming scheme "FRC-[year]-Team-4026"
+* select the "Copy the main branch only" option. You don't need other branches in your new project
+* [clone](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms) the repo to your computer to start development
+
+Once the repo is open in WPILib, refer to the [PUTLINKHERE] Common Lib Guide to see what modules you need to copy, or other adjustments made specifically for your project.
+
+All necessary files should be present in the project, since you forked off the master repo with all of them. If you seem to be missing an import, check your vendor libraries and the files in the "core" folder. You should have the following:
+* ITeamTalon.java
+* PidParameters.java
+* Scalar.java
+* TeamSparkMAX.java
+* TeamTalonFX.java
+* TeamUtils.java
+
+NOTE: You most likely want to use the Common Library to make your new project, but if for some reason you need a blank project, follow the alternative steps below.
+
+# Blank Project Creation
+
+1. Open WPILib.
+2. Click on the WPILib icon (top right side of the screen) to open the search bar
+3. search for "create a new project" and select the result to open the new project screen
+4. Select template, then java for the language, then "Command Robot"
+5. select a base folder (where the project will live on your computer), and name the project
+6. put in "4026" as the team number
+7. Click "Generate Project" and open it in a new window
+
+Once you’ve created the new project, copy the Phoenix.json and REVLib.json file URLs from the 
+[Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps) 
+page and install them using the vendor library in WPILib. Then, copy the following files from 
+[here](https://github.com/Decatur-High-GlobalDynamics/FRC-Showbot/tree/master/src/main/java/frc/robot) 
+into the src/main/java/frc/robot folder.
+-
+Once you’ve copied over the files, publish the project to GitHub. Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.

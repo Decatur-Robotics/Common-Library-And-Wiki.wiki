@@ -5,6 +5,7 @@
 * [Editing Documentation](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Editing-Documentation)
 * [Code Team to-do List](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Team-to‐do-List)
 ### [Git & GitHub](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/GitAndGitHub)
+* [General Setup](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms)
 * [Branching System](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Branching)
 * [How to Create Pull Requests](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Create-Pull-Requests-on-GitHub)
 * [How to Switch Branches](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Switch-Branches)

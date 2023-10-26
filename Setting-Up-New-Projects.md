@@ -1,4 +1,4 @@
-# Setting Up New Projects
+# # Setting Up New Projects
 
 Previously, making a new project involved making an empty template, copying several files from older projects, and asking veterans for a lot of help. With the Common Library, we hope to resolve these issues by streamlining the process as much as possible. 
 
@@ -36,5 +36,5 @@ Once you’ve created the new project, copy the Phoenix.json and REVLib.json fil
 page and install them using the vendor library in WPILib. Then, copy the following files from 
 [here](https://github.com/Decatur-High-GlobalDynamics/FRC-Showbot/tree/master/src/main/java/frc/robot) 
 into the src/main/java/frc/robot folder.
--
+
 Once you’ve copied over the files, publish the project to GitHub. Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.

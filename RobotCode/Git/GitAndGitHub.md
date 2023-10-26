@@ -1,5 +1,7 @@
 # Git & GitHub
 
+[General Setup](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms)
+
 [Branching](Git%20&%20GitHub%204d07e8b47db549abbd80fef761080303/Branching%2049f3d190716f4507b7ad0f6440cc9787.md)
 
 [How to Switch Branches](Git%20&%20GitHub%204d07e8b47db549abbd80fef761080303/How%20to%20Switch%20Branches%2069bb34ecdbdd4059bcad5a91db05dad1.md)

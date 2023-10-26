@@ -30,7 +30,7 @@ NOTE: You most likely want to use the Common Library to make your new project, b
 5. select a base folder (where the project will live on your computer), and name the project
 6. put in "4026" as the team number
 7. Click "Generate Project" and open it in a new window
-
+<br>
 Once you’ve created the new project, copy the Phoenix.json and REVLib.json file URLs from the 
 [Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps) 
 page and install them using the vendor library in WPILib. Then, copy the following files from 

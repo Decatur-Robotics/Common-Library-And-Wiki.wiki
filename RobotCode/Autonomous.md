@@ -1,5 +1,6 @@
 # Autonomous
 
+Autos are Commands 
 ****************************Creating an Autonomous****************************
 
 1. Navigate to RobotContainer.java

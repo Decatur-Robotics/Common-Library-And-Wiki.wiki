@@ -32,9 +32,17 @@ NOTE: You most likely want to use the Common Library to make your new project, b
 7. Click "Generate Project" and open it in a new window
 <br>
 Once you’ve created the new project, copy the Phoenix.json and REVLib.json file URLs from the 
+
 [Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps) 
 page and install them using the vendor library in WPILib. Then, copy the following files from 
 [here](https://github.com/Decatur-High-GlobalDynamics/FRC-Showbot/tree/master/src/main/java/frc/robot) 
-into the src/main/java/frc/robot folder.
+into the src/main/java/frc/robot folder. Just download them and drop them into your project folder
+* ITeamTalon.java
+* LogitechControllerButtons.java
+* PidParameters.java
+* Scalar.java
+* TeamUtils.java
+* TeamSparkMAX.java
+* TeamTalonFX.java
 
-Once you’ve copied over the files, publish the project to GitHub. Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.
+Once you’ve copied over the files, publish the project to GitHub (in the version control tab) . Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.

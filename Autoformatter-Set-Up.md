@@ -1,3 +1,5 @@
+Our autoformatter autoformats your code to meet our [code standards](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Standards). To set it up:
+
 First, copy [this](https://raw.githubusercontent.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/main/.vscode/java-formatter.xml) URL. It's a link to our config file.
 
 Next, open settings in VSCode by clicking the gear icon in the bottom left, then clicking Settings, or doing [Ctrl] + [,]

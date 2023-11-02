@@ -19,7 +19,6 @@
 * [Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps)
 * [Setting Up New Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setting-Up-New-Projects)
 * [Autoformatter Set Up](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autoformatter-Set-Up)
-* [Variable Naming Conventions](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Variable-and-Type-Naming)
 * [Autonomous](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autonomous)
 * [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
 * [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)

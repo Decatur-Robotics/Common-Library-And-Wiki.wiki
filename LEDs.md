@@ -1,8 +1,7 @@
 ***
-# Note: This wiki page is still WIP and is untested! Do not take anything in this page for fact before it has been tested.
+<h1 style="text-align: center;">LEDs</h1>
 ***
-<br>
-# LEDs
+## Note: This wiki page is still WIP and is untested! Do not take anything in this page for fact before it has been tested.
 ***
 LED Objects can be used with the `AddressableLED` class in the `edu.wpi.first.wpilibj` package.<br>
 **AddressableLED constructor** : `public AddressableLED(int port)`<br>

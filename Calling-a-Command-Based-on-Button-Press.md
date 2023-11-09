@@ -1,8 +1,8 @@
 # Calling a Command Based on Button Press
 
-Buttons on the logitech controller correspond to integers. We name these ints with their buttons in the LogitechControllerButtons class. Make sure you have this class inside the project.
+Buttons on the logitech controller correspond to integers. We name each one with their buttons in the LogitechControllerButtons class (included in the Common Library). Make sure you have this class inside the project.
 
-We assign button bindings (to control robot elements) inside the RobotContainer class. 
+We assign button bindings (to control robot elements) inside the RobotContainer class, binding certain buttons to certain commands to run. 
 Buttons can be bound to either the primary or secondary controller. Put your bindings under the corresponding method, either configurePrimaryBindings( ), or configureSecondaryBindings( ).
 
 To initialize a button use the type “JoystickButton” and define it as a new JoystickButton constructor, and pass in the controller the button will use, and the button’s identity from LCB (logitech controller buttons)

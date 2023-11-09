@@ -1,6 +1,8 @@
 # Autonomous
 
-Autos are Commands 
+Autos are Commands that run during the first 15 seconds of a match. They consist of multiple commands run in a specific order, to tell the robot what to do exactly.
+<br>
+<br>
 ****************************Creating an Autonomous****************************
 
 1. Navigate to RobotContainer.java

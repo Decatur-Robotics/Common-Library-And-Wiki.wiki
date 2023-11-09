@@ -1,6 +1,7 @@
 # Current Limits
 
-Using current limits can avoid breakers tripping and ensure the robot works throughout the entire match.
+Current Limits limit the total amount of voltage going into something.
+<br>Using them can avoid breakers tripping and ensure the robot works throughout the entire match.
 
 First, create a variable of type SupplyCurrentLimitConfiguration and set its current limit to something around 55 volts:
 

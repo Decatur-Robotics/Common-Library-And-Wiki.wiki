@@ -32,11 +32,11 @@ public class Example {
 
 
 \> **Each line should not have more than 100 characters.**
-If a single line of code or comment would have more than 100 characters, split it into multiple lines. For code, this does not mean splitting it into multiple statements; just add a line break.
+<br>If a single line of code or comment would have more than 100 characters, split it into multiple lines. For code, this does not mean splitting it into multiple statements; just add a line break.
 <br>Ex: `if(LocalDateTime.now().compareTo(lastSwapTime.plusSeconds(Constants.AGITATOR_REVERSE_TIME)) == 1) {` is 99 characters.
 
 \> **Comments and naming must be in American English.**
-This includes you, Davis.
+<br>This includes you, Davis.
 # Naming
 \> **Prioritize explanatory names over concise names.**
 <br>Avoid abbreviations. It’s okay for names to be long. Longer names are better than unclear names. The only exception to this rule is when you're looping a certain amount of times in a `for` loop.
@@ -49,17 +49,17 @@ private final int addressibleLedPixels = 21; // <- This is much better!
 ```
 
 \> **Variables use lower camelCase naming.**
-Variable names should be lowercase, except for the first letter of each word after the first. Acronyms are treated as a word.
+<br>Variable names should be lowercase, except for the first letter of each word after the first. Acronyms are treated as a word.
 <br>Ex: leftMotor
 <br>Ex: Pid
 
 \> **Types, enums, and enum values use upper camelcase naming.**
-Types (classes and interfaces), enums, and enum values should be lowercase, except for the first letter of each word.
+<br>Types (classes and interfaces), enums, and enum values should be lowercase, except for the first letter of each word.
 <br>Ex: ShooterSubsystem
 <br>Ex: ITeamTalon
 
 \> **Methods use lower camelcase naming.**
-Methods use the same naming as variables
+<br>Methods use the same naming as variables
 <br>Ex: setMotorPowers
 
 \> **Final primitives should be all uppercase, with underscores between words.**

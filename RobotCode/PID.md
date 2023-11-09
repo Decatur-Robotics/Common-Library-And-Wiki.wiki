@@ -1,8 +1,10 @@
 # PID
 
-It’s the special magic sauce of Mustard. It’s like Grey Poupon. Goes nice with ketchup. PID is used if we are trying to go from one particular value or position(elevator position, etc.) to another.
+> **It’s the special magic sauce of Mustard. It’s like Grey Poupon. Goes nice with ketchup.**
+<br>
+<br>PID is used if we are trying to go from one particular value or position(elevator position, etc.) to another. It has a wide variety of use cases, of which we mainly use it for driving motors to specific values. We haven't fully researched it, but to use it for our purposes, see below:
 
-PID has three variables: Proportional, Integral, and Derivative. We don’t use integral in FRC. Proportional drives the value towards the target value. Derivative compensates for error.
+PID has three variables: **Proportional**, **Integral**, and **Derivative**. We don’t use integral in FRC. **Proportional** drives the value towards the target value. **Derivative** compensates for error.
 
 To start, create PIDController object and variables to store the P, I, and D (either do testing and/or run [SysID](PID%2033131d2f7fe04961b4763005b0c4239f/SysID%20d6b8f24a86ad4772bf104b928fbb61b9.md)  to get the values):
 

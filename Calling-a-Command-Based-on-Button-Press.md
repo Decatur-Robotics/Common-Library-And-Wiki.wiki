@@ -5,7 +5,7 @@ Buttons on the logitech controller correspond to integers. We name each one with
 We assign button bindings (to control robot elements) inside the RobotContainer class, binding certain buttons to certain commands to run. All buttons are assigned in the RobotContainer class, so navigate there first before doing anything else.
 <br>
 <br>Buttons can be bound to either the **primary** or **secondary** controller. Make sure to put your bindings under the corresponding method, either:  <br>
-`configurePrimaryBindings( )`, or `configureSecondaryBindings( )`.
+`configurePrimaryBindings( )` , or `configureSecondaryBindings( )`.
 
 To initialize a button use the type “JoystickButton” and define it as a new JoystickButton constructor, and pass in the controller the button will use, and the button’s identity from LCB (logitech controller buttons)
 

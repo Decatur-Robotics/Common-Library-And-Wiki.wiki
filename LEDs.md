@@ -1,5 +1,5 @@
 ***
-<h1 style="text-align: center;">LEDs</h1>
+# LEDs
 ***
 ## Note: This wiki page is still WIP and is untested! Do not take anything in this page for fact before it has been tested.
 ***

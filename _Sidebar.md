@@ -23,7 +23,6 @@
 * [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
 * [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)
 * [Current Limits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Current-Limits)
-* [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
 * [PID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/PID)
 * [SysID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SysID)
 * [Pneumatics](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoi))
@@ -43,6 +42,7 @@
 * [Object Detection](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Object-Vision)
 * [Raspberry Pi](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Raspberry-Pi)
 * [Network Tables](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/NetworkTables)
+* [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
 ***
 
 ## Scout Janssen

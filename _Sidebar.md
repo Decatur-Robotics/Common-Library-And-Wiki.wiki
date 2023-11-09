@@ -23,7 +23,6 @@
 * [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
 * [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)
 * [Current Limits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Current-Limits)
-* [Network Tables](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/NetworkTables)
 * [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
 * [PID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/PID)
 * [SysID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SysID)
@@ -37,11 +36,13 @@
 ### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
 * [SparkMAX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SPARK-MAX-(TeamSparkMAX))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))
+
 ### [Vision](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vision)
 * [Apriltags](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Apriltag-Vision)
 * [Camera Display on Shuffleboard](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Camera-on-Shuffleboard)
 * [Object Detection](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Object-Vision)
 * [Raspberry Pi](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Raspberry-Pi)
+* [Network Tables](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/NetworkTables)
 ***
 
 ## Scout Janssen

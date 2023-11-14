@@ -1,6 +1,6 @@
 # Clearing Sticky Faults
 
-Sticky faults are something we have to fix. We don’t know exactly what they are, but when mechanical says we need to clear them, here’s what to do:
+Sticky faults are something we have to fix, relating to some kind of electrical error. We don’t know exactly what they are, but when mechanical says we need to clear them, here’s what to do:
 
 1. Go to the robot, and bring your computer
 

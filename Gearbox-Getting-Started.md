@@ -36,8 +36,48 @@ Once everything is installed, open the downloaded repository in VS Code. In the 
 This command will install all of Gearbox's dependencies and packages. This is required for Gearbox to operate correctly.
 It might take a while for all the packages to install, but once they are all downloaded, we are ready to move on the next step.
 
+# Configuring Gearbox
+Gearbox is configured by settings and strings that are loaded from a private .env file. Most values present are fairly self-explanatory, but you can see the definitions of these values in [enviroment.d.ts](https://github.com/Decatur-High-GlobalDynamics/Gearbox/blob/main/enviroment.d.ts).
+
+This file is not included by default in the Gearbox repository, as it exposes clear-text API keys and security codes, however, we can make our own very quickly.
+
+`/.env`
+```
+NEXTAUTH_URL=
+NEXTAUTH_SECRET=
+GOOGLE_ID=
+GOOGLE_SECRET=
+
+MONGO_DB_URI=
+DB=
+
+TBA_URL=
+TBA_KEY=
+
+API_URL=
+API_KEY=
+
+DEFAULT_IMAGE=
+
+FILL_TEAMS=
+```
+
 # Initializing Gearbox
 
-Gearbox is a NextJS based project. NextJS is a React framework that supports many features such as handling React in webpages, managing data and routing. NextJS is special as it a popular full-stack framework which means that
+Gearbox is a NextJS based project. NextJS is a React framework that supports many features such as handling React in webpages, managing data and routing. NextJS is special as it is a popular full-stack framework which means that it allows us to code webpages (client-side) and server-side functions all in one place. It additionally supports many features such as [Server-side Rendering](https://nextjs.org/docs/pages/building-your-application/rendering/server-side-rendering) and integrated data fetching which means that it works super duper fast.
+
+To operate a NextJS project, we use these three core commands:
+- `npm run dev` - Starts a local development server with [Fast Refresh](https://nextjs.org/docs/architecture/fast-refresh)
+- `npm run build` - Creates an optimized production build of the project
+- `npm run start` - Starts the production build of your code
+
+For running our local development build, run `npm run dev`. As your first time initializing the code, it may take a minute for the entire project to fully boot. Once everything is configured, you can see the code running live at https://localhost:3000.
+
+Now you can explore Gearbox just like it is online! 
+
+As you may notice, the pages might load a bit slower than normal- this is expected because the server and pages are constantly recompiled in order to show your latest changes.
+
+# Creating 
+
 
 

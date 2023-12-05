@@ -8,7 +8,7 @@ In this tutorial, you will learn how to become a master in the mysterious ways o
 We will begin by installing Gearbox locally on your machine, and getting it running correctly. Then we will implement our own web page from scratch
 using Gearbox's internal libraries.
 
-This tutorial assumes you have basic knowledge of NodeJS, HTML, CSS, and React. Each one of these prerequisites has easy and accessible online guides if you need to learn these core components of web development.
+This tutorial assumes you have basic knowledge of NodeJS/TypeScript, HTML, CSS, and React. Each one of these prerequisites has easy and accessible online guides if you need to learn these core components of web development.
 
 This tutorial is also much easier if you use VS Code, and there are even several extensions that can make your life even easier such as [Tailwind Support](https://marketplace.visualstudio.com/items?itemName=bradlc.vscode-tailwindcss)
 
@@ -42,7 +42,7 @@ Gearbox is configured by settings and strings that are loaded from a private .en
 This file is not included by default in the Gearbox repository, as it exposes clear-text API keys and security codes, however, we can make our own very quickly.
 
 `/.env`
-```
+```env
 NEXTAUTH_URL=
 NEXTAUTH_SECRET=
 GOOGLE_ID=
@@ -94,5 +94,83 @@ Let's begin first by looking over how the project is structured. Everything in G
 /styles - holds CSS files- as we use Tailwind it is not used outside of global fonts/settings
 ```
 
+To begin lets create a new page in `/pages`, lets name it something obvious like `teamOverview.tsx`. We can fill this file initially with some general boilerplate code. Included are comments that have some explanation for each piece's function.
 
+```ts
+import { Team } from "@/lib/Types"; // Imports the Team type
+import { useEffect, useState } from "react" // Imports basic functions from react
 
+import { useCurrentSession } from "@/lib/client/useCurrentSession"; // imports a method for getting the user's current auth
+
+import ClientAPI from "@/lib/client/ClientAPI"; // imports the client-side API
+import Container from "@/components/Container"; // imports the container react component (which contains the nav-bar, auth verification, and header)
+
+const api = new ClientAPI("gearboxiscool"); // create an instance of the client-side API, gearboxiscool is the private auth key
+
+export default function TeamOverview() { // declare our react component
+
+    const { session, status } = useCurrentSession(); // fetch your current session
+
+    return <Container requireAuthentication={true} hideMenu={false}></Container> // create the barebones web page
+}
+```
+
+As we can see, the contents here are pretty self-explanatory and really work to show how simple the internals of Gearbox are. To actually add some functionality, we need to get data. To do this, lets update our component with a couple of things.
+
+First lets add a state to keep track of our data fetching. We can use this later to show whether the page is loading later. We can also have a state to hold our future data (an array of Teams)
+```ts
+const[loading, setLoading] = useState(false);
+const[teams, setTeams] = useState<Team[]>([]);
+```
+
+Now we can begin with our data fetching. To do this, we are going to add a `useEffect` clause that calls an asynchronous function to our component. We will define this function in a second.
+
+```ts
+useEffect(() => {
+
+  fetchData();
+}, []);
+
+```
+
+This ensures that whenever the component resets, we fetch data from the server using our function. 
+
+*Note: React does not support `async/await` in hooks, which means we have to call them outside of the hook or in a `useCallback` function*
+
+Now we can define our function that actually uses our API to fetch data from the server and the database. The majority of the operations in Gearbox are structured similarly to this way.
+
+```ts
+async function fetchData => () = {
+  setLoading(true); // set the fetching process
+  const teamData: Teams[] = await api.allTeams() // specific API path that gets every team in the database
+  setTeams(teamData);
+  setLoading(false); // all done!
+}
+```
+Now this means we have cached data that is fetched from our server. Now we can actually work to display this data.
+
+*Note: This tutorial is focused on working with Gearbox's internals, it is not a course on UI design 🥲*
+
+In our Container element, we can include some basic formatting to better serve our data:
+
+```jsx
+<div className="flex flex-col w-1/2">
+
+</div>
+```
+
+Now inside of this, we can iterate through our team data, using `Array.map`:
+
+```jsx
+{
+  teams.map((team, index) => <div> 
+<h1>{team.name}</h1>
+<h2>{team.number}</h2>
+</div>)
+}
+```
+
+Now in it's complete glory, here is our final code: 
+```tsx
+ill post it when im home
+```

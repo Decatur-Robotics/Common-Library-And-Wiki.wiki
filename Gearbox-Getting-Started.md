@@ -77,7 +77,22 @@ Now you can explore Gearbox just like it is online!
 
 As you may notice, the pages might load a bit slower than normal- this is expected because the server and pages are constantly recompiled in order to show your latest changes.
 
-# Creating 
+# Creating A Custom Page
+
+Now that we have Gearbox running, we can begin contributing and in particular, adding a new page. For this example, we will create a page that shows all of Gearbox's Teams, plus statistics, on one central page.
+
+Let's begin first by looking over how the project is structured. Everything in Gearbox rests inside their respective directories:
+
+```
+/certs - holds the official HTTPS certifications
+/components - holds reusable React components (not really implemented)
+/lib - holds internal specific server-side code for Gearbox (ex: API and DB functions)
+/lib/client - holds client-specific functions (ex: API, WebSockets)
+/lib/dev - holds code for development features (ex: fake-user generation)
+/pages - holds the actual web pages of Gearbox, split into sub-directories according to the SLUG (Short URL) pattern
+/public - holds hosted content resources
+/styles - holds CSS files- as we use Tailwind it is not used outside of global fonts/settings
+```
 
 
 

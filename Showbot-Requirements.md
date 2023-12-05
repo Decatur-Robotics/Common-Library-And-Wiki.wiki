@@ -10,4 +10,4 @@ DriveCommand should read from joystick input to move the respective side's motor
 
 ShooterSubsystem needs 2 motors.
 
-ShootCommand should spin the motors when a button is held.
+ShootCommand should spin the shooter motors when a button is held.

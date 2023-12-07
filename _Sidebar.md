@@ -47,7 +47,10 @@
 * [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
 ***
 
-## Scout Janssen
+## Gearbox
+* [Getting Started](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Gearbox-Getting-Started)
+
+## Scout Janssen (Legacy, Deprecated)
 Up to date as of SJ2, end of 2023 season
 * [Connecting to Server](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Connecting-to-Server-Interface)
 * [Pasting into Command Prompt](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Paste-into-Command-Prompt)

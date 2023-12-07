@@ -1,8 +1,7 @@
 ***
 # LEDs
 ***
-## Note: This wiki page is still WIP and is untested! Do not take anything in this page for fact before it has been tested.
-***
+## Setup
 LED Objects can be used with the `AddressableLED` class in the `edu.wpi.first.wpilibj` package.<br>
 **AddressableLED constructor** : `public AddressableLED(int port)`<br>
 <br>
@@ -10,15 +9,44 @@ In order to actually modify the LEDs, you will need to use the `AddressableLEDBu
 **AddressableLEDBuffer constructor** : `public AddressableLEDBuffer(int length)`<br>
 Note that length actually refers to the amount of "pixels" in the LED display.<br>
 <br>
-Then, you need to set the length (amount of pixels) of your AddressableLED object using the respective `setLength` method.
+Then, you need to set the length (amount of pixels) of your AddressableLED object using the respective `setLength` method.<br>
+<br>
+And finally, you need to set the data of the LED using `AddressableLED#setData(buffer)`, and initiate it with `AddressableLED#start`.
 <br>
 ### Your code should end up looking something like this:
-```
-AddressableLED led = new AddressableLED(0);
-AddressableLEDBuffer ledBuffer = new AddressableLEDBuffer(300); // The WS2812B model LED, in this case, has 300 pixels.
+```java
+// The following code is a snippet from the LED subsystem I wrote.
+private AddressableLED led;
+private AddressableLEDBuffer buffer;
 
-led.setLength(ledBuffer.getLength());
+private static final int port = 0; // The PWM port of the LED strip
+private int length; // How many "pixels" are on the strip
+
+public LEDSubsystem(int pixels) {
+
+	this.length = pixels;
+
+	buffer = new AddressableLEDBuffer(pixels);
+
+	led = new AddressableLED(port);
+	led.setLength(pixels);
+	led.setData(buffer);
+	led.start();
+
+}
 ```
+## LED Usage
+Actually using the LEDs is actually very easy. The `AddressableLEDBuffer` class has various methods to make your life much easier.<br>
+<br>
+### Setting specific pixels
+> **__NOTE: You need to update the `AddressableLED`'s data after making changes to the buffer!__**<br>
+<br>
+There are two different methods that you can use to set specific pixels:
+- `AddressableLEDBuffer#setRGB`
+- `AddressableLEDBuffer#setHSV`
+
+You can also loop though every pixel using a for loop to set every single pixel.<br>
+After setting the buffer's pixels, you need to update it using `AddressableLED#setData(buffer)`.
 
 
 <sup><sub>LEDs are very cool. 👍👍👍</sup></sub>

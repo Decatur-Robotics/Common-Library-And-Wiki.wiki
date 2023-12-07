@@ -44,7 +44,7 @@ This file is not included by default in the Gearbox repository, as it exposes cl
 `/.env`
 ```env
 NEXTAUTH_URL=https://localhost:3000/
-NEXTAUTH_SECRET=theoisawesome
+NEXTAUTH_SECRET=theoissuperawesome
 GOOGLE_ID=[create a Google oauth key and put it here]
 GOOGLE_SECRET=[create a Google oauth key and put it here]
 

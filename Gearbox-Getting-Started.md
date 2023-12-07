@@ -2,7 +2,7 @@
 
 ***
 Theo Gillespie - Nov 30th, 2023
-### Hello there young padawan!
+### Howdy, Let's Get Right To It
 In this tutorial, you will learn how to become a master in the mysterious ways of Gearbox (SJ3). 
 
 We will begin by installing Gearbox locally on your machine, and getting it running correctly. Then we will implement our own web page from scratch
@@ -43,23 +43,23 @@ This file is not included by default in the Gearbox repository, as it exposes cl
 
 `/.env`
 ```env
-NEXTAUTH_URL=
-NEXTAUTH_SECRET=
-GOOGLE_ID=
-GOOGLE_SECRET=
+NEXTAUTH_URL=https://localhost:3000/
+NEXTAUTH_SECRET=theoisawesome
+GOOGLE_ID=[create a Google oauth key and put it here]
+GOOGLE_SECRET=[create a Google oauth key and put it here]
 
-MONGO_DB_URI=
-DB=
+MONGODB_URI=mongodb://localhost:27017
+DB=demo
 
-TBA_URL=
-TBA_KEY=
+TBA_URL=https://www.thebluealliance.com/api/v3
+TBA_KEY=[create a TBA API key]
 
-API_URL=
-API_KEY=
+API_URL=/api/
+API_KEY=gearboxiscool
 
-DEFAULT_IMAGE=
+FILL_TEAMS=true
 
-FILL_TEAMS=
+DEFAULT_IMAGE=/user.jpgcd 
 ```
 
 # Initializing Gearbox
@@ -140,11 +140,11 @@ This ensures that whenever the component resets, we fetch data from the server u
 Now we can define our function that actually uses our API to fetch data from the server and the database. The majority of the operations in Gearbox are structured similarly to this way.
 
 ```ts
-async function fetchData => () = {
-  setLoading(true); // set the fetching process
-  const teamData: Teams[] = await api.allTeams() // specific API path that gets every team in the database
-  setTeams(teamData);
-  setLoading(false); // all done!
+const fetchData = async () => {
+        setLoading(true); // set the fetching process
+        const teamData: Team[] = await api.allTeams() // specific API path that gets every team in the database
+        setTeams(teamData);
+        setLoading(false); // all done!
 }
 ```
 Now this means we have cached data that is fetched from our server. Now we can actually work to display this data.
@@ -154,23 +154,73 @@ Now this means we have cached data that is fetched from our server. Now we can a
 In our Container element, we can include some basic formatting to better serve our data:
 
 ```jsx
-<div className="flex flex-col w-1/2">
-
-</div>
+<div className="flex flex-col w-1/2"></div>
 ```
 
 Now inside of this, we can iterate through our team data, using `Array.map`:
 
 ```jsx
-{
-  teams.map((team, index) => <div> 
-<h1>{team.name}</h1>
-<h2>{team.number}</h2>
-</div>)
-}
+<h1 className="text-5xl font-bold ">Teams in the Database:</h1>
+            <div className="divider mb-10"></div>
+            {
+                teams.map((team, index) => <div className="card bg-base-200 w-1/2" key={index}> 
+                    <div className="card-body">
+                        <h1 className="text-2xl font-semibold text-accent">{team.name} - {team.number}</h1>
+                        <h2 className="text-xl">Participated for {team.seasons.length} seasons</h2>
+                        <h2 className="text-md font-bold">{team.users.length} Members</h2>
+                    </div>
+                </div>)
+            }
 ```
 
 Now in it's complete glory, here is our final code: 
 ```tsx
-ill post it when im home
+//teamOverview.tsx
+import { Team } from "@/lib/Types"; // Imports the Team type
+import { useEffect, useState } from "react" // Imports basic functions from react
+
+import { useCurrentSession } from "@/lib/client/useCurrentSession"; // imports a method for getting the user's current auth
+
+import ClientAPI from "@/lib/client/ClientAPI"; // imports the client-side API
+import Container from "@/components/Container"; // imports the container react component (which contains the nav-bar, auth verification, and header)
+
+const api = new ClientAPI("gearboxiscool"); // create an instance of the client-side API, gearboxiscool is the private auth key
+
+export default function TeamOverview() { // declare our react component
+
+    const { session, status } = useCurrentSession(); // fetch your current session
+
+    const[loading, setLoading] = useState(false);
+    const[teams, setTeams] = useState<Team[]>([]);
+
+    useEffect(() => {
+        fetchData();
+    }, []);
+
+    const fetchData = async () => {
+        setLoading(true); // set the fetching process
+        const teamData: Team[] = await api.allTeams() // specific API path that gets every team in the database
+        setTeams(teamData);
+        setLoading(false); // all done!
+    }
+
+    return <Container requireAuthentication={true} hideMenu={false}>
+        <div className="flex flex-col w-1/2 ml-10">
+            <h1 className="text-5xl font-bold ">Teams in the Database:</h1>
+            <div className="divider mb-10"></div>
+            {
+                teams.map((team, index) => <div className="card bg-base-200 w-1/2" key={index}> 
+                    <div className="card-body">
+                        <h1 className="text-2xl font-semibold text-accent">{team.name} - {team.number}</h1>
+                        <h2 className="text-xl">Participated for {team.seasons.length} seasons</h2>
+                        <h2 className="text-md font-bold">{team.users.length} Members</h2>
+                    </div>
+                </div>)
+            }
+        </div>
+    </Container> // create the barebones web page
+}
 ```
+
+Now once we login, have some pre-exisiting teams in the database, we can view our masterpiece at https://localhost:3000/teamOverview.
+

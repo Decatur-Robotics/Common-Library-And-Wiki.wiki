@@ -62,7 +62,7 @@ private final int addressibleLedPixels = 21; // <- This is much better!
 <br>Methods use the same naming as variables
 <br>Ex: setMotorPowers
 
-\> **Final primitives should be all uppercase, with underscores between words.**
+\> **Final primitives and enums should be all uppercase, with underscores between words.**
 <br>Ex: GEAR_RATIO
 
 \> **Final objects should use upper camelcase.**

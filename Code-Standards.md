@@ -179,7 +179,7 @@ if (Robot.isTest())
 <br>Put @Override on the line before the method declaration. This annotation should be added to execute(), end(), etc.
 
 \> **No racist comments**
-<br>This is for you, you know who you are(Sam Cox).
+<br>This is for you Sean.
 
 \> **Use multi-line comment style for comments longer than 2 lines.**
 <br>2-line comments use double-slash (//).

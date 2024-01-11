@@ -37,9 +37,6 @@ public class Example {
 
 \> **Comments and naming must be in American English.**
 <br>This includes you, Davis.
-
-\> **No racist naming or comments**
-<br>This is for you Sean.
 # Naming
 \> **Prioritize explanatory names over concise names.**
 <br>Avoid abbreviations. It’s okay for names to be long. Longer names are better than unclear names. The only exception to this rule is when you're looping a certain amount of times in a `for` loop.
@@ -180,6 +177,8 @@ if (Robot.isTest())
 
 \> **Use the @Override annotation on method overrides.**
 <br>Put @Override on the line before the method declaration. This annotation should be added to execute(), end(), etc.
+
+\> **No racist comments**
 
 \> **Use multi-line comment style for comments longer than 2 lines.**
 <br>2-line comments use double-slash (//).

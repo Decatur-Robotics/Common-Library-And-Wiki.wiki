@@ -37,6 +37,9 @@ public class Example {
 
 \> **Comments and naming must be in American English.**
 <br>This includes you, Davis.
+
+\> **No racist naming or comments**
+<br>This is for you Sean.
 # Naming
 \> **Prioritize explanatory names over concise names.**
 <br>Avoid abbreviations. It’s okay for names to be long. Longer names are better than unclear names. The only exception to this rule is when you're looping a certain amount of times in a `for` loop.

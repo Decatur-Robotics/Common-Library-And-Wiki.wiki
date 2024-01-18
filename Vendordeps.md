@@ -6,3 +6,4 @@ These are the main vendordeps we use in our code. Every project using control sy
 Copy the link address (the URL, not the text), then go into WPILib. Then, using the command palette (click the WPILib icon in the top-right), Manage Vendor Libraries > Install New Libraries (Online) > Paste the link address
 * [REV Vendordep](https://software-metadata.revrobotics.com/REVLib-2023.json)
 * [CTRE Vendordep](https://maven.ctr-electronics.com/release/com/ctre/phoenix/Phoenix5-frc2023-latest.json)
+* [PhotonLib Vendordep](https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json)

@@ -27,7 +27,7 @@
 * [Current Limits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Current-Limits)
 * [PID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/PID)
 * [SysID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SysID)
-* [Pneumatics](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoi))
+* [Pneumatics](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoid)
 * [Robot.java, TeleopInit, DisabledInit](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Robot-java-(TeleopInit,-DisabledInit))
 * [Sensors](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Sensors)
 * [SetDefaultCommand](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/setDefaultCommand)

@@ -35,6 +35,7 @@
 * [Wait for Time](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Wait-for-Time)
 * [SlewRateLimiter](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SlewRateLimiter)
 ### [Logging](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Using-ILogSource)
+* [ILogSource](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Using-ILogSource)
 ### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
 * [SparkMAX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SPARK-MAX-(TeamSparkMAX))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))

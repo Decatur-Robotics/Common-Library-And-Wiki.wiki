@@ -1,5 +1,5 @@
 To Open:
-Navigate to the [Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/projects) tab under the organization (even inside a repo!). Open the [Code Team To Do List](https://github.com/orgs/Decatur-High-GlobalDynamics/projects/1). 
+Navigate to the [Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/projects) tab under the organization (even inside a repo!). Open the [Code Team To Do List](https://github.com/orgs/Decatur-Robotics/projects/2/views/1). 
 
 The todo list is organized using several different Views, the tabs at the top of the screen. These are used to navigate through different tasks in various stages of completion. To add a task to the list, go the the "All" view, and put in your item title at the bottom(there is a bar for it). Once you enter, the item is added to the list. Be sure the add the following to it:
 

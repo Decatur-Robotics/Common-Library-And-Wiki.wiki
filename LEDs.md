@@ -7,9 +7,9 @@ LED Objects can be used with the `AddressableLED` class in the `edu.wpi.first.wp
 <br>
 In order to actually modify the LEDs, you will need to use the `AddressableLEDBuffer` object found in the same package.<br>
 **AddressableLEDBuffer constructor** : `public AddressableLEDBuffer(int length)`<br>
-Note that length actually refers to the amount of "pixels" in the LED display.<br>
+Length refers to the amount of LEDs, or "pixels" on the LED strip.<br>
 <br>
-Then, you need to set the length (amount of pixels) of your AddressableLED object using the respective `setLength` method.<br>
+Then, you need to set the length (amount of LEDs) of your AddressableLED object using the respective `setLength` method. Note that you should never ever call `getLength` <br>
 <br>
 And finally, you need to set the data of the LED using `AddressableLED#setData(buffer)`, and initiate it with `AddressableLED#start`.
 <br>
@@ -20,7 +20,7 @@ private AddressableLED led;
 private AddressableLEDBuffer buffer;
 
 private static final int port = 0; // The PWM port of the LED strip
-private int length; // How many "pixels" are on the strip
+private int length; // How many leds, or "pixels" are on the strip
 
 public LEDSubsystem(int pixels) {
 
@@ -32,6 +32,8 @@ public LEDSubsystem(int pixels) {
 	led.setLength(pixels);
 	led.setData(buffer);
 	led.start();
+
+	led.setData(buffer);
 
 }
 ```

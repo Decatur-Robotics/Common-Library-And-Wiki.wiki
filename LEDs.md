@@ -36,17 +36,16 @@ public LEDSubsystem(int pixels) {
 }
 ```
 ## LED Usage
-Actually using the LEDs is actually very easy. The `AddressableLEDBuffer` class has various methods to make your life much easier.<br>
+Actually using the LEDs is very easy. The `AddressableLEDBuffer` class has various methods to make your life much easier.<br>
 <br>
 ### Setting specific pixels
 > **__NOTE: You need to update the `AddressableLED`'s data after making changes to the buffer!__**<br>
 <br>
-There are two different methods that you can use to set specific pixels:
-- `AddressableLEDBuffer#setRGB`
-- `AddressableLEDBuffer#setHSV`
-
-You can also loop though every pixel using a for loop to set every single pixel.<br>
-After setting the buffer's pixels, you need to update it using `AddressableLED#setData(buffer)`.
+There are two different methods that you can use to set specific pixels:<br>
+- `AddressableLEDBuffer#setRGB` <br>
+- `AddressableLEDBuffer#setHSV` <br><br>
+\> You can also loop though every pixel using a for loop to set all pixels.<br><br>
+\> After setting the buffer's pixels, you need to update it using `AddressableLED#setData(buffer)`. It is recommended to do this after you are finished changing pixels rather than every time you change a pixel.
 
 
 <sup><sub>LEDs are very cool. 👍👍👍</sup></sub>

@@ -13,9 +13,9 @@ Creating a new page is pretty easy. First, locate the trackpad on your laptop. I
 \> Surround text in `*` to italicize it, and `**` to bold it. 
 <br>Example: `**This text is bolded!**` **This text is bolded!**
 
-\> Surround text in \` to create single-line code blocks `like so`, and ``` to create multi-line code blocks. Put `jsx` before your \`\`\` to color-format your code block in java.
+\> Surround text in \` to create single-line code blocks `like so`, and ``` to create multi-line code blocks. Put `java` after your \`\`\` (on the same line) to color-format your code block in java.
 <br> Color-formatted java code looks like so:
-```jsx
+```jave
 private static boolean isCheeseAwesome() {
    return true;
 }

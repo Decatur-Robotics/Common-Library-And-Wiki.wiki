@@ -15,7 +15,7 @@ Creating a new page is pretty easy. First, locate the trackpad on your laptop. I
 
 \> Surround text in \` to create single-line code blocks `like so`, and ``` to create multi-line code blocks. Put `java` after your \`\`\` (on the same line) to color-format your code block in java.
 <br> Color-formatted java code looks like so:
-```jave
+```java
 private static boolean isCheeseAwesome() {
    return true;
 }

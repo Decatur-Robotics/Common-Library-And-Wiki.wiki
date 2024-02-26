@@ -24,8 +24,8 @@ Most code runs in a while true loop. At the beginning of this loop, it is import
 
 **********************************************************Specific Vision Documentation**********************************************************
 
-[Object Vision](Vision%20b6111312d7ee4ffa927f3a6dadef6338/Object%20Vision%206ba307ce43fb4af8b06cf1898e87f029.md)
+[Object Vision](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Object-Vision)
 
-[Apriltag Vision](Vision%20b6111312d7ee4ffa927f3a6dadef6338/Apriltag%20Vision%20a7c6917116c348e5a794d51ffd18d8da.md)
+[Apriltag Vision](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Apriltag-Vision)
 
-[Camera on Shuffleboard](Vision%20b6111312d7ee4ffa927f3a6dadef6338/Camera%20on%20Shuffleboard%20f5870c5162fa4f10933f9e28f7ae75ed.md)
+[Camera on Shuffleboard](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Camera-on-Shuffleboard)

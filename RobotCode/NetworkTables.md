@@ -8,7 +8,7 @@
 | Send to Table | rioComms.send(Table, Key, Value) |  |
 | Get from Table |  | TeamUtils.getFromNetworkTables(Table, Key) |
 
-[List of Tables](NetworkTables%206da30219f0c44b7181f37ae2999e1b1e/List%20of%20Tables%205a1a755196bd421ab17a9b8ba3e8b8eb.md)
+[List of Tables](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/List-of-Tables)
 
 **Reading the data:**
 <br>When you run the code under the function “Get from Table”, here’s how it works:

@@ -2,7 +2,7 @@
 ***
 
 ## General
-* [Editing Documentation](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Editing-Documentation)
+* [Editing Documentation & Markdown Syntax](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Editing-Documentation-&-Markdown-Syntax)
 * [Code Team to-do List](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Team-to‐do-List)
 * [Code Standards](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Standards)
 * [Common Library Structure](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Common-Library-Structure)

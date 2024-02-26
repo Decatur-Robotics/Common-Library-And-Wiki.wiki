@@ -1,4 +1,4 @@
-# SPARK MAX (TeamSparkMAX)
+# Spark MAX & Spark FLEX (TeamSparkBase)
 
 Motors:
 

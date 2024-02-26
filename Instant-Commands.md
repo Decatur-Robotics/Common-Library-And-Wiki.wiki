@@ -13,7 +13,7 @@ InstantCommands are just like commands, but instead of creating a class and pass
 <br>
 You aren't convinced yet, are you?<br>
 <br>
-Here's an example of a __normal__, stinky command:
+Here's an example of a __normal__, stinky command:<br>
 <sub>ShooterCommand.java</sub>
 ```java
 
@@ -42,6 +42,7 @@ public void execute()
 public void end()
 {
     shooter.doThingThree();
+    shooter.doThingFour();
 }
 
 ...
@@ -53,6 +54,21 @@ public void end()
 Not only that, we just added one to the large, increasingly smelly pile of commands that we already have! The stench reminds me a lot of Renato.<br>
 <br>
 The much better way is to use an **InstantCommand** under the `edu.wpi.first.wpilibj2.command` package. This uses [Java Runnables](https://www.geeksforgeeks.org/runnable-interface-in-java/) rather than a command-extending class instance.<br>
-Here's an example of the **AMAZING** InstantCommand in effect!
+<br>
+Here's an example of the **AMAZING** InstantCommand in effect!<br>
+<sub>RobotContainer.java</sub>
+```java
+private void configureBindings()
+{
+    YButton
+        .onTrue(new InstantCommand(() -> shooter.doThingOne()))
+        .whileTrue(new InstantCommand(() -> shooter.doThingTwo()))
+        .onFalse(new InstantCommand(() -> {
+            shooter.doThingThree();
+            shooter.doThingFour();
+         }));
+}
+```
 
-
+That's **SO** much better, isn't it?<br>
+However, there **ARE** cases where the boring, old normal Command-extending class should just be used over InstantCommand, such as if the command is really long and should probably be put in another file. InstantCommand should only really be used if the commands are small/insignificant.

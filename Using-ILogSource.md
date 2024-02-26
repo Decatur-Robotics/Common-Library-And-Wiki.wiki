@@ -51,4 +51,9 @@ logFinest("Finest message");
 ```
 and so on for all level types except for OFF and ALL.
 
+**`logException(Exception e)`**<br>
+When you have an exception object (from a try/catch block for example), use this method. It will log at log severe, but add a stack trace.
+
+**`logException(String msg)`**<br>
+Creates a new `Exception` object with the specified message and then passes it to `logException(Exception e)`.
 

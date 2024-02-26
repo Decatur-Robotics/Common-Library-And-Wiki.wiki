@@ -22,4 +22,4 @@ Then, to calculate a power based on the PID, do (it returns the power/output):
 pid.calculate(current, target);
 ```
 
-[SysID](PID%2033131d2f7fe04961b4763005b0c4239f/SysID%20d6b8f24a86ad4772bf104b928fbb61b9.md)
+[SysID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SysID)

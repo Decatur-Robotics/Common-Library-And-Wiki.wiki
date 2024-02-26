@@ -13,11 +13,11 @@ There are ten methods implemented in your class. These methods make use of Level
 In order of severity:
 1. **SEVERE** used for serious failures or problems.
 1. **WARNING** used for indicating potential problems.
-1. **INFO** used for informational logging.
+1. **INFO** used for informational logging. This level will by default always show, no matter the source.
 1. **CONFIG** used for configuration logging.
-1. **FINE** used for basic tracing information.
+1. **FINE** used for basic tracing information. This level is for logs we want when testing a specific class, but do not always want to see.
 1. **FINER** used for fairly detailed tracing logs.
-1. **FINEST** used for the most detailed tracing logs. <br>
+1. **FINEST** used for the most detailed tracing logs, such as logging in `periodic`.. <br>
 
 These levels are accessed through the level variable that should also be implemented. An example of this follows:
 ```java

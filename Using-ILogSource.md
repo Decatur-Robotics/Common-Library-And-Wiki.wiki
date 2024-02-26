@@ -19,21 +19,21 @@ In order of severity:
 1. **FINER** used for fairly detailed tracing logs.
 1. **FINEST** used for the most detailed tracing logs, such as logging in `periodic`.. <br>
 
-These levels are accessed through the level variable that should also be implemented. An example of this follows:
+These levels are accessed through the level enumerator that should also be implemented. An example of this follows:
 ```java
 Level.FINE;
 //or
 Level.WARNING;
 ```
  
-* **setLogFilterLevel(Level LevelOfMessage)** <br>
+**`setLogFilterLevel(Level LevelOfMessage)`** <br>
 Takes one Logger level input shown above. Results in the level input or higher are logged and anything lower is ignored. For example in the following code:
 ```java
 setLogFilterLevel(Level.CONFIG);
 ```
 This call results in all log messages that are lower in severity than CONFIG being ignored and dismissed. In this case, the levels that would be ignored are any that are the levels FINE, FINER, or FINEST. In addition to this, you can use the Levels ALL or OFF to turn all messages on or off.
 
-* **log(Level levelOfMessage, String Message)** <br>
+**`log(Level levelOfMessage, String Message)`** <br>
 takes two inputs the level of the message being sent and the string message. Note that ALL and OFF CANNOT be used as a message severity and can only be used for the filter level. An example of the use of this function include:
 ```java
 Log(Level.SEVERE, "Severe message");
@@ -41,7 +41,7 @@ Log(Level.SEVERE, "Severe message");
 Log(Level.INFO, "Informational message");
 ```
 
-* **log + Level to use()** <br>
+**`log + Level to use()`** <br>
 The remaining eight methods include a log with a specific level following for less ambiguous code. The name of the method will be "log" plus the level of the message capitalized. Examples of these messages are:
 ```java
 logFine("Fine message");

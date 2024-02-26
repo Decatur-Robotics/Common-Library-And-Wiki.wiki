@@ -31,12 +31,12 @@
 * [Robot.java, TeleopInit, DisabledInit](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Robot-java-(TeleopInit,-DisabledInit))
 * [Sensors](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Sensors)
 * [SetDefaultCommand](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/setDefaultCommand)
-* [Shuffleboard Logging](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Shuffleboard-Logging)
 * [Wait for Time](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Wait-for-Time)
 * [SlewRateLimiter](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SlewRateLimiter)
 * [LEDs](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/LEDs)
 ### Logging
 * [ILogSource](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Using-ILogSource)
+* [Shuffleboard Logging](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Shuffleboard-Logging)
 ### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
 * [Spark MAX & Spark FLEX](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Spark-MAX-&-Spark-FLEX-(TeamSparkBase))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))

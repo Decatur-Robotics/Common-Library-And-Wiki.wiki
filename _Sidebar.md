@@ -36,6 +36,7 @@
 * [SlewRateLimiter](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SlewRateLimiter)
 * [LEDs](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/LEDs)
 * [InstantCommand]*(https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Instant-Commands)
+* [LimitSwitches](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Limit-Switches)
 ### Logging
 * [ILogSource](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Using-ILogSource)
 * [Shuffleboard Logging](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Shuffleboard-Logging)

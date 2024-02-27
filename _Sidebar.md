@@ -58,8 +58,8 @@
 * [Accessing the Database (APIs)](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Gearbox-Interacting-with-the-Databse)
 
 ## IntelliJ Community
-* [Installation] (https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
-* [Necessary Plugins] (https://seankid.github.io/stupidity.rcws/)
+* [Installation](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
+* [Necessary Plugins](https://seankid.github.io/stupidity.rcws/)
 
 ## Scout Janssen (Legacy, Deprecated)
 Up to date as of SJ2, end of 2023 season

@@ -13,6 +13,7 @@
 * [How to Switch Branches](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Switch-Branches)
 * [Code Reviews](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Reviews)
 * [Reverting Commits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Revert-to-Previous-Github-Commit)
+* [Singleton Pattern](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Singleton-Pattern)
 ***
 
 ## Robot Code

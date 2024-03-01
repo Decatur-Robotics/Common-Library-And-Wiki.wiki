@@ -18,6 +18,7 @@
 
 ## Robot Code
 * [What You Need to Install](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
+* [Necessary IntelliJ Plugins](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/IntelliJ-Plugins)
 * [Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps)
 * [Setting Up New Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setting-Up-New-Projects)
 * [Autoformatter Set Up](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autoformatter-Set-Up)
@@ -56,10 +57,6 @@
 ## Gearbox
 * [Getting Started](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Gearbox-Getting-Started)
 * [Accessing the Database (APIs)](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Gearbox-Interacting-with-the-Databse)
-
-## IntelliJ Community
-* [Installation](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
-* [Necessary Plugins](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/IntelliJ-Plugins)
 
 ## Scout Janssen (Legacy, Deprecated)
 Up to date as of SJ2, end of 2023 season

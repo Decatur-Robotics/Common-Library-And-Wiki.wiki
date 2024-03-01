@@ -59,7 +59,7 @@
 
 ## IntelliJ Community
 * [Installation](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
-* [Necessary Plugins](https://seankid.github.io/stupidity.rcws/)
+* [Necessary Plugins](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/IntelliJ-Plugins)
 
 ## Scout Janssen (Legacy, Deprecated)
 Up to date as of SJ2, end of 2023 season

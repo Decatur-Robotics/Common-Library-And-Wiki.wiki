@@ -32,6 +32,7 @@
 * [Pneumatics](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoid))
 * [Robot.java, TeleopInit, DisabledInit](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Robot-java-(TeleopInit,-DisabledInit))
 * [Sensors](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Sensors)
+* [Potentiometers](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Potentiometers)
 * [SetDefaultCommand](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/setDefaultCommand)
 * [Wait for Time](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Wait-for-Time)
 * [SlewRateLimiter](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SlewRateLimiter)

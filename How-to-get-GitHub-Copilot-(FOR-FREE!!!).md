@@ -23,4 +23,55 @@ First, you will need to:
 ### Now, we wait.
 You will now have to wait for up to 7 days for an email back from GitHub.
 
-# I have not currently received this email. I will finish writing this documentation when I have.
+![Screenshot 2024-03-14 163423](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/assets/97747093/6ccad5da-b243-409a-b50a-8d72dc1fc579)
+<br>
+The email should look something like this one when recieved.
+Next, click on the Global Campus link, and sign up for a global campus account if prompted.
+<br>
+Once you are done with that, simply go to [here](https://github.com/features/copilot/plans), and click Copilot Individual. Don't worry about the $10 cost, if you did the previous steps correctly it shall say you can get copilot for free. Do so and then yay you have copilot!!!!! 
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+<br>
+help.

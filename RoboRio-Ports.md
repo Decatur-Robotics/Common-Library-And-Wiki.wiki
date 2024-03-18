@@ -8,3 +8,8 @@ Digital inputs read one of two states - “high” or “low.” By default, the
 
 // Initializes a DigitalInput on DIO 0
 DigitalInput input = new DigitalInput(0);
+
+### How to read the value of a digital input:
+
+// Gets the value of the digital input.  Returns true if the circuit is open.
+input.get();

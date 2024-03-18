@@ -25,3 +25,13 @@ input.setAverageBits(2);
 
 // Initializes an AnalogTrigger using the above input
 AnalogTrigger trigger1 = new AnalogTrigger(input);
+
+### How to set Trigger Points
+
+To convert the analog signal to a digital one, it is necessary to specify at what values the trigger will enable and disable. These values may be different to avoid “dithering” around the transition point:
+
+// Sets the trigger to enable at a raw value of 3500, and disable at a value of 1000
+trigger.setLimitsRaw(1000, 3500);
+
+// Sets the trigger to enable at a voltage of 4 volts, and disable at a value of 1.5 volts
+trigger.setLimitsVoltage(1.5, 4);

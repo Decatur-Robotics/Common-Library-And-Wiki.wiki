@@ -3,19 +3,6 @@
 An interface is an abstract class that is used to group related methods with empty bodies.
 To "inherit" an interface you have to use the implements keyword, just like you would do with a normal class, but with different words.
 
-Example:
-
-`interface Car {`
-    `public void horn ();`
-`}`
-
-`public class Ford implements Car {`
-    `public void horn () {`
-        `System.out.println("Meep-meep");`
-    `}`
-`}`
-
-
 > **NOTE**
 
 You cannot create an object of an interface, just like abstract classes.

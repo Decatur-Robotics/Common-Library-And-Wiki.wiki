@@ -1,4 +1,24 @@
 ## What is a Roborio port?
+The roboRIO is a mess of ports which all accept different voltages and communication standards. More information can be found here: [[1]](http://www.ni.com/pdf/manuals/374474a.pdf)
+
+
+RoboRIO ports
+From the NI roboRIO user Manual for FRC
+
+From the NI roboRIO user Manual for FRC:
+
+Digital Input/Output (DIO): Used for certain digital sensors, like limit switches or encoders (more about these later).
+R2-232
+I2C port: Can be used with one of the NAVX gyros
+CAN (Controller Area Network) port: Used to power/signal TalonSRX's and the pneumatics control module
+Power connector: Gets wired to the Power Distribution Board
+USB device port: This port provides one way that the laptop can interface with the roboRIO (for loading code or driving the robot, for example). It is more reliable than the ethernet connection. This port is USBb female.
+USB Host Retention Mount: used for securing USB devices plugged into the RIO (like a camera, for instance).
+USB Host ports: used for interfacing the roboRIO with USB devices like a camera or the NAVX gyro
+Ethernet port: used for communicating with the wireless mesh radio or interfacing with the laptop (through an ethernet cord).
+Serial peripheral interface (SPI) bus: used for interfacing with certain sensors like the Gyro included in the Kit of Parts.
+LEDs for status:
+
 
 The roboRIO’s FPGA supports up to 26 digital inputs. 10 of these are made available through the built-in DIO ports on the RIO itself, while the other 16 are available through the [MXP](https://docs.wpilib.org/en/stable/docs/software/frc-glossary.html#term-MXP) breakout port.
 

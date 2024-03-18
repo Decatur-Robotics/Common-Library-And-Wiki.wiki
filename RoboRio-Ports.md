@@ -13,3 +13,15 @@ DigitalInput input = new DigitalInput(0);
 
 // Gets the value of the digital input.  Returns true if the circuit is open.
 input.get();
+
+### How to create a Digital Input from an Analog trigger:
+
+// Initializes an AnalogTrigger on port 0
+AnalogTrigger trigger0 = new AnalogTrigger(0);
+
+// Initializes an AnalogInput on port 1 and enables 2-bit oversampling
+AnalogInput input = new AnalogInput(1);
+input.setAverageBits(2);
+
+// Initializes an AnalogTrigger using the above input
+AnalogTrigger trigger1 = new AnalogTrigger(input);

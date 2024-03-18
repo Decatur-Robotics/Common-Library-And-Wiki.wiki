@@ -6,6 +6,7 @@
 * [Code Team to-do List](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Team-to‐do-List)
 * [Code Standards](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Standards)
 * [Common Library Structure](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Common-Library-Structure)
+* [Interfaces](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Interface)
 ### [Git & GitHub](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/GitAndGitHub)
 * [General Setup](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms)
 * [Branching System](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Branching)
@@ -14,7 +15,6 @@
 * [Code Reviews](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Reviews)
 * [Reverting Commits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Revert-to-Previous-Github-Commit)
 * [Singleton Pattern](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Singleton-Pattern)
-* [Interfaces](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Interface)
 ***
 
 ## Robot Code

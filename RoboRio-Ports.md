@@ -13,7 +13,6 @@ DigitalInput input = new DigitalInput(0);
 ### How to read the value of a digital input:
 
 // Gets the value of the digital input.  Returns true if the circuit is open.
-
 input.get();
 
 ### How to create a Digital Input from an Analog trigger:

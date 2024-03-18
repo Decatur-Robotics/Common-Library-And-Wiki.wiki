@@ -69,3 +69,5 @@ Up to date as of SJ2, end of 2023 season
 * [Updating SJ2](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Updating-Scout-Janssen)
 * [Compare Stats Page](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Using-Compare-Stats-Page)
 * [Manual Competition Creation](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Using-Manual-Competition-Creation)
+
+## Code Team Lore

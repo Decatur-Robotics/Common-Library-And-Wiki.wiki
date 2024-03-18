@@ -7,20 +7,25 @@ Digital inputs read one of two states - “high” or “low.” By default, the
 ### How to initialize digital input:
 
 // Initializes a DigitalInput on DIO 0
+
 DigitalInput input = new DigitalInput(0);
 
 ### How to read the value of a digital input:
 
 // Gets the value of the digital input.  Returns true if the circuit is open.
+
 input.get();
 
 ### How to create a Digital Input from an Analog trigger:
 
 // Initializes an AnalogTrigger on port 0
+
 AnalogTrigger trigger0 = new AnalogTrigger(0);
 
 // Initializes an AnalogInput on port 1 and enables 2-bit oversampling
+
 AnalogInput input = new AnalogInput(1);
+
 input.setAverageBits(2);
 
 // Initializes an AnalogTrigger using the above input
@@ -31,7 +36,9 @@ AnalogTrigger trigger1 = new AnalogTrigger(input);
 To convert the analog signal to a digital one, it is necessary to specify at what values the trigger will enable and disable. These values may be different to avoid “dithering” around the transition point:
 
 // Sets the trigger to enable at a raw value of 3500, and disable at a value of 1000
+
 trigger.setLimitsRaw(1000, 3500);
 
 // Sets the trigger to enable at a voltage of 4 volts, and disable at a value of 1.5 volts
+
 trigger.setLimitsVoltage(1.5, 4);

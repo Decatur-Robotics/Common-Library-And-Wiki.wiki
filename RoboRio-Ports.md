@@ -36,3 +36,19 @@ trigger.setLimitsRaw(1000, 3500);
 // Sets the trigger to enable at a voltage of 4 volts, and disable at a value of 1.5 volts
 trigger.setLimitsVoltage(1.5, 4);
 ```
+### How to limit the motion of a mechanism:
+```java
+Spark spark = new Spark(0);
+
+// Limit switch on DIO 2
+DigitalInput limit = new DigitalInput(2);
+
+public void autonomousPeriodic() {
+    // Runs the motor forwards at half speed, unless the limit is pressed
+    if(!limit.get()) {
+        spark.set(.5);
+    } else {
+        spark.set(0);
+    }
+}
+```

@@ -2,4 +2,4 @@
 <br>
 it's at 
 <br>
-[ball](https://docs.google.com/document/d/14r1kIEItf2zmqwa5VJQLveg_f_PlMXoRnXStc3ch1KA/edit?usp=sharing)
+[link](https://docs.google.com/document/d/14r1kIEItf2zmqwa5VJQLveg_f_PlMXoRnXStc3ch1KA)

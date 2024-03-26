@@ -28,7 +28,7 @@
 * [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
 * [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)
 * [Current Limits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Current-Limits)
-* [PID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/PID)
+* [PID Config and Usage](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/PID-Configuration-and-Usage)
 * [SysID](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/SysID)
 * [Pneumatics](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoid))
 * [Robot.java, TeleopInit, DisabledInit](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Robot-java-(TeleopInit,-DisabledInit))

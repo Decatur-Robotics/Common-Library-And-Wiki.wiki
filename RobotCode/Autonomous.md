@@ -24,7 +24,7 @@ Autos are Commands that run during the first 15 seconds of a match. They consist
 
 ************************************************************Putting autonomous choices into shuffleboard for match selection************************************************************
 
-See [Shuffleboard Logging](Shuffleboard%20Logging%20aa16cff786674532bcc87fbff2e12448.md) for more information regarding Shuffleboard and how we log data
+See [Shuffleboard Logg](Shuffleboard%20Logging%20aa16cff786674532bcc87fbff2e12448.md)[i](google.com)[ng](Shuffleboard%20Logging%20aa16cff786674532bcc87fbff2e12448.md) for more information regarding Shuffleboard and how we log data
 
 1. Create a new variable of type SendableChooser<Command>, and set it equal to a new sendable chooser. This allows us to select different options in shuffleboard
     

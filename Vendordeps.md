@@ -4,6 +4,6 @@ Vendordeps are our library import system. We use them to import external librari
 These are the main vendordeps we use in our code. Every project using control systems from these companies need their associated vendordep. If you need them, here is how to install:
 
 Copy the link address (the URL, not the text), then go into WPILib. Then, using the command palette (click the WPILib icon in the top-right), Manage Vendor Libraries > Install New Libraries (Online) > Paste the link address
-* [REV Vendordep](https://software-metadata.revrobotics.com/REVLib-2023.json)
-* [CTRE Vendordep](https://maven.ctr-electronics.com/release/com/ctre/phoenix/Phoenix5-frc2023-latest.json)
+* [REV Vendordep](https://software-metadata.revrobotics.com/REVLib-2024.json)
+* [CTRE Vendordep](https://maven.ctr-electronics.com/release/com/ctre/phoenix6/latest/Phoenix6-frc2024-latest.json)
 * [PhotonLib Vendordep](https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json)

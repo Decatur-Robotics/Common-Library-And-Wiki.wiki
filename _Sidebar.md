@@ -7,7 +7,7 @@
 * [Code Standards](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Standards)
 * [Common Library Structure](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Common-Library-Structure)
 * [Interfaces](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Interface)
-### [Git & GitHub](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/GitAndGitHub)
+### Git & GitHub
 * [General Setup](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms)
 * [Branching System](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Branching)
 * [How to Create Pull Requests](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Create-Pull-Requests-on-GitHub)

@@ -48,6 +48,10 @@
 * [Spark MAX & Spark FLEX](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Spark-MAX-&-Spark-FLEX-(TeamSparkBase))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))
 * [Pneumatics](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoid))
+### Sensors
+* [Potentiometers](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Potentiometers)
+* [Limit Switches](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Limit-Switches)
+* [Analog Gyro](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Analog-gyro)
 
 ### [Vision](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vision)
 * [Apriltags](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Apriltag-Vision)

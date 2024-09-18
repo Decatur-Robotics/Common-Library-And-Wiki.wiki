@@ -44,7 +44,7 @@
 ### Logging
 * [ILogSource](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Using-ILogSource)
 * [Shuffleboard Logging](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Shuffleboard-Logging)
-### [Movement](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
+### [Movement and Actuation](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
 * [Spark MAX & Spark FLEX](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Spark-MAX-&-Spark-FLEX-(TeamSparkBase))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))
 

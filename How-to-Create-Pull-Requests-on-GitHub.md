@@ -6,16 +6,19 @@ We use pull requests to merge branches into dev, which also requires a [code rev
 <br>
 To make a pull request, first, press the pull request tab on the top bar of your GitHub page. Second, the green “New pull request” button shown below.
 
-![Screenshot 2023-08-08 5.31.06 PM.png](How%20to%20Create%20Pull%20Requests%20on%20GitHub%2043f42503ac0c4053bf779dc8fb3e8298/Screenshot_2023-08-08_5.31.06_PM.png)
+![Screenshot 2024-09-19 164054](https://github.com/user-attachments/assets/ffaa2ad5-c1d3-4089-b1db-2fb8951aa90a)
+
 
 When you do this a new menu will appear where you can select the branches that you will request to merge. Once you’ve done this press the “Create pull request” button.
+![Screenshot 2024-09-19 164547](https://github.com/user-attachments/assets/74294bce-a005-4307-a42d-af25b90feb38)
 
-![Screenshot 2023-08-08 5.32.23 PM.png](How%20to%20Create%20Pull%20Requests%20on%20GitHub%2043f42503ac0c4053bf779dc8fb3e8298/Screenshot_2023-08-08_5.32.23_PM.png)
+
 
 After this is done you will write and describe the request and reason for it. Then press the “create pull request” button again.
 
-![Screenshot 2023-08-08 5.33.27 PM.png](How%20to%20Create%20Pull%20Requests%20on%20GitHub%2043f42503ac0c4053bf779dc8fb3e8298/Screenshot_2023-08-08_5.33.27_PM.png)
+
+
 
 Now finally you can request specific people to view your code review
+![Screenshot 2024-09-19 165500](https://github.com/user-attachments/assets/d6885932-1842-496c-8a53-ecc175fb726a)
 
-![Screenshot 2023-08-08 5.34.54 PM.png](How%20to%20Create%20Pull%20Requests%20on%20GitHub%2043f42503ac0c4053bf779dc8fb3e8298/Screenshot_2023-08-08_5.34.54_PM.png)

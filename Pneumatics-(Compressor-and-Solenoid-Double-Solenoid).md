@@ -2,14 +2,16 @@
 
 basic frc guide: [https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/pneumatics.html](https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/pneumatics.html) 
 
-For pneumatics, you work with two parts:
+For pneumatics, you work with two parts[:](https://tenor.com/view/pneumatic-system-schematic-diagram-gif-17874126)
+
 Compressor- compress air into the stuff
+
 Solenoid- switchy thing that controls air flow
 
-ports:
-all are a part of the pneumatics hub port
-each solenoid uses a  normal port, double solenoids use 2
-compressor just uses the pneumatics hub port
+Ports:
+* All are a part of the pneumatics hub port
+* Each solenoid uses a  normal port, double solenoids use 2
+* Compressor just uses the pneumatics hub port
 
 Compressors:
 
@@ -50,3 +52,4 @@ kReverse- 2nd port
 | --- | --- |
 | doublesolenoid.set(Value) | sets solenoid to value |
 | doublesolenoid.toggle() | switch from forward/reverse and vice versa. If off, does nothing |
+***

@@ -3,7 +3,8 @@ The CAN(Controller Area Network) bus is a communication system used by the robot
 There are some commands for CAN buses
 **.optimizeBusUtilization();** allows you to configure what the CAN bus should send out
 here is an example,
-```java
+```
+java
 public void periodic() {
 		if (shooterMountMotorLeft.hasResetOccurred()
 				|| shooterMountMotorRight.hasResetOccurred()) {
@@ -12,3 +13,4 @@ public void periodic() {
 			shooterMountMotorLeft.getRotorPosition().setUpdateFrequency(20);
 		}
 	}
+```

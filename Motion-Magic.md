@@ -45,3 +45,42 @@ The Motion Magic® jerk, acceleration, and cruise velocity can be configured in 
 For more information on configs, visit the [PID](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/PID-Configuration-and-Usage) documentation.
 
 <p>Once the variables are configured, the Motion Magic® request can be sent to the TalonFX. The control request object has an optional feedforward term that can be used to add an arbitrary value to the output, which can be useful to account for the effects of gravity.</p>
+
+```java    // create a Motion Magic request, voltage output
+    final MotionMagicVoltage m_request = new MotionMagicVoltage(0);
+    
+    // set target position to 100 rotations
+    m_talonFX.setControl(m_request.withPosition(100));
+```
+
+
+## Motion Magic Plus (Dynamic Motion Magic)
+> This feature requires the device to be [Pro licensed](https://v6.docs.ctr-electronics.com/en/stable/docs/licensing/licensing.html) and on a [CANivore](https://v6.docs.ctr-electronics.com/en/stable/docs/canivore/canivore-intro.html). When unlicensed, the TalonFX will disable control output and trip the UnlicensedFeatureInUse fault.
+<p>Using a Pro-licensed Talon FX connected to a CANivore allows Dynamic Motion Magic to be used, allowing for the cruise velocity, acceleration, and jerk to be modified directly in the control request during motion. This can be used to set up different values for acceleration vs deceleration or to speed up and slow down the profile on the fly.
+
+The movement variables are configured in the same way as a regular Motion Magic® request. However, the cruise velocity, acceleration, and jerk parameters are set up in the control request, not the Motion Magic config group.
+
+Once the variables are configured, the Dynamic Motion Magic request can be sent to the TalonFX. The control request object has an optional feedforward term that can be used to add an arbitrary value to the output, which can be useful to account for the effects of gravity.</p>
+
+```lolcode
+    // create a Dynamic Motion Magic request, voltage output
+    // default velocity of 80 rps, acceleration of 400 rot/s^2, and jerk of 4000 rot/s^3
+    final DynamicMotionMagicVoltage m_request =
+       new DynamicMotionMagicVoltage(0, 80, 400, 4000);
+    
+    if (m_joy.getAButton()) {
+       // while the joystick A button is held, use a slower profile
+       m_request.Velocity = 40; // rps
+       m_request.Acceleration = 80; // rot/s^2
+       m_request.Jerk = 400; // rot/s^3
+    } else {
+       // otherwise use a faster profile
+       m_request.Velocity = 80; // rps
+       m_request.Acceleration = 400; // rot/s^2
+       m_request.Jerk = 4000; // rot/s^3
+    }
+    
+    // set target position to 100 rotations
+    m_talonFX.setControl(m_request.withPosition(100));
+    
+```

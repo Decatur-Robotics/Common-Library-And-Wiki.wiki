@@ -11,3 +11,4 @@ Here is all the stuff you should need to get set up for Robot Code!
 * AdvantageScope -Installed with WPILib, used for logging and testing
 * Shuffleboard -Installed with FRC Game Tools, used for logging and driver station displays
 * [balenaEtcher](https://etcher.balena.io/#download-etcher) -Use to flash SD cards for coprocessors, typically for Photonvision
+* [GitHub Desktop](https://desktop.github.com/download/) -App for easy git use

@@ -10,3 +10,4 @@ Here is all the stuff you should need to get set up for Robot Code!
 * [Pathplanner](https://pathplanner.dev/gui-getting-started.html) -Generates motion profiled paths for the robot to follow in autos
 * AdvantageScope -Installed with WPILib, used for logging and testing
 * Shuffleboard -Installed with FRC Game Tools, used for logging and driver station displays
+* [balenaEtcher](https://etcher.balena.io/#download-etcher) -Use to flash SD cards for coprocessors, typically for Photonvision

@@ -7,3 +7,4 @@ Copy the link address (the URL, not the text), then go into WPILib. Then, using 
 * [REV Vendordep](https://software-metadata.revrobotics.com/REVLib-2024.json)
 * [CTRE Vendordep](https://maven.ctr-electronics.com/release/com/ctre/phoenix6/latest/Phoenix6-frc2024-latest.json)
 * [PhotonLib Vendordep](https://maven.photonvision.org/repository/internal/org/photonvision/photonlib-json/1.0/photonlib-json-1.0.json)
+* [PathPlannerLib Vendordep](https://3015rangerrobotics.github.io/pathplannerlib/PathplannerLib2024.json)

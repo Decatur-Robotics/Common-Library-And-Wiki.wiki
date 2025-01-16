@@ -65,6 +65,9 @@ private final int addressibleLedPixels = 21; // <- This is much better!
 \> **Final primitives and enums should be all uppercase, with underscores between words.**
 <br>Ex: GEAR_RATIO
 
+\> **For final constants located in sub-constants files (ex. "ArmConstants.java"), they should NOT have the related system as part of their name.
+<br>Ex: "ARM_KP" should be instead just written as "KP"
+
 \> **Final objects should use upper camelcase.**
 <br>Ex: SwerveConfig
 

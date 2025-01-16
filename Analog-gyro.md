@@ -5,3 +5,10 @@ AnalogGyro can be initialized in your code using the code below, inside of it yo
 // Creates an AnalogGyro object on port 0
 AnalogGyro gyro = new AnalogGyro(0);
 ```
+
+A few pieces of code to use this include 
+
+* void `calibrate()` which calibrates the gyro by running samples and choosing the median
+* AnalogInput `GetAnalogInput` gets the analog input
+
+More info for code applications can be found on [this WPILIB page](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/AnalogGyro.html)

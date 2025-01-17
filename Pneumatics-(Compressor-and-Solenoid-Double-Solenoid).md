@@ -2,37 +2,37 @@
 
 basic frc guide: [https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/pneumatics.html](https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/pneumatics.html) 
 
-For pneumatics, you work with two parts[:](https://tenor.com/view/pneumatic-system-schematic-diagram-gif-17874126)
+For pneumatics, you work with two parts:
 
-Compressor- compress air into the stuff
+Compressor- Fills the system with air
 
-Solenoid- switchy thing that controls air flow
+Solenoid- a valve that open/closes to emit air into pistons for movement.
 
-Ports:
-* All are a part of the pneumatics hub port
-* Each solenoid uses a  normal port, double solenoids use 2
-* Compressor just uses the pneumatics hub port
+## Ports:
+* both the compressor and solenoids are wired to the Pneumatics Hub module. 
+* The compressor has a dedicated slot that does require a port
+* The solenoids with each require a port number on the hub
 
-Compressors:
+## Compressors:
 
 - CTRE Pneumatics Control Module (CTREPCM)
 - REV Robotics Pneumatics Hub (REVPH)
 
-setup Compressor:
+An example REV compressor setup:
 
-| Compressor(PneumaticsModuleType) | constructor with type (ex. PneumaticsModuleType.CTREPCM) |
-| --- | --- |
-| .enableDigital() | enables digital switch, need this for compressor to work |
+```
+private final Compressor compressor;
 
-full documentation:
-[https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Compressor.html#enableDigital()](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Compressor.html#enableDigital())
+compressor = new Compressor(PneumaticsModuleType.REVPH);
+```
+Compressors have an auto-enabled digital closed-loop control setting that must be kept on. This will automatically fill it and shut it off when needed.
 
-Solenoids:
+see the [compressor](https://github.wpilib.org/allwpilib/docs/release/java/edu/wpi/first/wpilibj/Compressor.html) documentation for more information
 
-| Solenoid(moduleType, int channel) | Constructor, channel is the port |
-| --- | --- |
-| set(boolean on) | true- solenoid is on, false- off |
-| toggle() | swaps settings (on to off, off to on) |
+
+## Solenoids:
+
+There are two options for solenoids: ```Solenoid```, which includes one usable open/close valve for single-direction flow, and ```DoubleSolenoid```, which has a directional valve for two-directional flow. The latter is more commonly used. 
 
 Solenoids can pulse, more in the full documentation
 

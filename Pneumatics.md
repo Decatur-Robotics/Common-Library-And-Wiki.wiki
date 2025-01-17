@@ -41,7 +41,7 @@ There are two options for solenoids: ```Solenoid```, which includes one usable o
 
 Solenoids can pulse, more in the full documentation
 
-## Single Solenoids
+### Single Solenoids
 
 Single solenoids are controlled by the ```Solenoid``` class. To construct the Solenoid object, the desired port number and pneumatics module type or CAN ID must be inputted.
 
@@ -56,7 +56,7 @@ To set the value of the solenoid call ```.set(true)``` or ```.set(false)``` to e
 ~~~
 
 
-## Double Solenoids
+### Double Solenoids
 
 Double Solenoids are controlled by the ```DoubleSolenoid``` class. They are constructed similarly but now take in 2 different ports, a forward channel which comes first, and a reverse channel which comes second. 
 ~~~

@@ -2,14 +2,14 @@
 
 For pneumatics, you work with two parts:
 
-Compressor- Fills the system with air
+Compressor- Fills the system with air.
 
 Solenoid- a valve that open/closes to emit air into pistons for movement.
 
 ## Ports:
 * both the compressor and solenoids are wired to the Pneumatics Hub module. 
-* The compressor has a dedicated slot that does require a port
-* The solenoids with each require a port number on the hub
+* The compressor has a dedicated slot that does require a port.
+* The solenoids with each require a port number on the hub.
 
 ## Compressors:
 

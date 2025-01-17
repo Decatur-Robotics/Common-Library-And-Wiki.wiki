@@ -35,9 +35,20 @@ Slot0Configs slot0Configs = talonFXConfigs.Slot0;
         slot0Configs.kI = ExampleConstants.EXAMPLE_MOTOR_KI; 
         slot0Configs.kD = ExampleConstants.EXAMPLE_MOTOR_KD;
 ```
-After setting your configurations, apply them to the motors with the command apply(), here is a code example:
+After setting your configurations, apply them to the motors with the command ```.apply()```, here is a code example:
 ```java
         climberMotorLeft.getConfigurator().apply(talonFXConfigs);
         climberMotorRight.getConfigurator().apply(talonFXConfigs);
 ```
-## 
+## Control Output Types
+
+Basic [Control Type](https://v6.docs.ctr-electronics.com/en/latest/docs/api-reference/device-specific/talonfx/talonfx-control-intro.html) overview
+
+*TalonFX currently supports three base control output types: DutyCycle, Voltage, and TorqueCurrentFOC (which we don't use).
+
+### DutyCycle
+A DutyCycle control request outputs a proportion of the supply voltage, which typically ranges from 1 to -1. This is generally used when you're trying to move at the maximum speed possible, such as a typical drivetrain.
+
+### Voltage
+A Voltage control request directly controls the output voltage of the motor. It is capped by the supply voltage to the device, but it is typically unaffected, resulting in more stable and reproducible behavior than a DutyCycle control request.
+

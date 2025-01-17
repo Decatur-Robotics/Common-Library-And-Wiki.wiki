@@ -13,7 +13,7 @@ Solenoid- a valve that open/closes to emit air into pistons for movement.
 
 ## Compressors:
 
-Basic [Compressor] (https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/pressure.html) overview
+Basic [Compressor](https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/pressure.html) overview
 - CTRE Pneumatics Control Module (CTREPCM)
 - REV Robotics Pneumatics Hub (REVPH)
 
@@ -31,7 +31,7 @@ see the [compressor](https://github.wpilib.org/allwpilib/docs/release/java/edu/w
 
 ## Solenoids:
 
-Basic [Solenoid] (https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/solenoids.html) overview
+Basic [Solenoid](https://docs.wpilib.org/en/stable/docs/software/hardware-apis/pneumatics/solenoids.html) overview
 
 There are two options for solenoids: ```Solenoid```, which includes one usable open/close valve for single-direction flow, and ```DoubleSolenoid```, which has a directional valve for two-directional flow. The latter is more commonly used. 
 

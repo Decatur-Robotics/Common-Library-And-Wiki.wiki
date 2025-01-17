@@ -1,4 +1,4 @@
-# Pneumatics (Compressor and Solenoid/Double Solenoid)
+# Pneumatics
 
 For pneumatics, you work with two parts:
 

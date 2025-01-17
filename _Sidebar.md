@@ -43,7 +43,7 @@
 ### [Movement and Actuation](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Movement-Documentation-(Motors-and-such))
 * [Spark MAX & Spark FLEX](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Spark-MAX-&-Spark-FLEX-(TeamSparkBase))
 * [TalonFX](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Talon-(TeamTalonFX))
-* [Pneumatics](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Pneumatics-(Compressor-and-Solenoid-Double-Solenoid))
+* [Pneumatics](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Pneumatics)
 ### Sensors
 * [Potentiometers](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Potentiometers)
 * [Limit Switches](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Limit-Switches)

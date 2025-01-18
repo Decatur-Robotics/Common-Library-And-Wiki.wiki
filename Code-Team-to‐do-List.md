@@ -5,8 +5,8 @@ The todo list is organized using several different Views, the tabs at the top of
 
 1. A description explaining what it is (also add details relating to what we need to do for it)
 2. A repository to edit (if applicable)
-3. Item Priority (critical, high, medium, low, or just for fun)
-4. Item Category (Robot Code, Scout Janssen, or Other)
+3. Item Priority (Varying stages of 'must happen' alongside 'just for fun')
+4. Tags (enhancement and documentation are the most common)
 5. Assignees (Assign yourself if you are doing it, otherwise ask leadership)
 6. Date (if applicable)
 

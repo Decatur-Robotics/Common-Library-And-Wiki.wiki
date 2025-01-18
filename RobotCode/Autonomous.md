@@ -65,3 +65,41 @@ See [Shuffleboard Logg](Shuffleboard%20Logging%20aa16cff786674532bcc87fbff2e1244
     	return autoChooser.getSelected();
     }
     ```
+
+
+**Configuring an auto**
+
+You will need to register all the commands in Autonomous.java in `public void registerNamedCommands()`, then you can register them with 
+```java
+NamedCommands.registerCommand("Ex: Intake", new IntakeCommand(Intake, anything else you want to run with the intake));
+```
+
+Then you need to use `registerAutosAsNamedCommands()`, somewhat like this:
+```java 
+ private void registerAutosAsNamedCommands()
+    {
+        for (String auto : AutoBuilder.getAllAutoNames())
+            NamedCommands.registerCommand("Auto " + auto, getPathPlannerAuto(auto));
+
+    }
+```
+
+After that you need to get pathplanner with the auto you need to use a method with the command `pathFindThenFollowPath()` command like this:
+```java
+  protected static Command followPath(final String PathName)
+    {
+        final PathPlannerPath path = PathPlannerPath.fromPathFile(PathName);
+        return AutoBuilder.pathfindThenFollowPath(path, SwerveConstants.PathConstraints);
+    }
+```
+You may also need to get the pathplanner auto and you can use something like this:
+```java
+protected static Command getPathPlannerAuto(final String PathName)
+    {
+        return new PathPlannerAuto(PathName);
+    }
+```
+And finally you need to build the auto command using something like this 
+```java
+    public abstract Optional<Command> buildAutoCommand();
+```

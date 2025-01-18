@@ -31,10 +31,12 @@ NOTE: You most likely want to use the Common Library to make your new project, b
 6. put in "4026" as the team number
 7. Click "Generate Project" and open it in a new window
 <br>
-Once you’ve created the new project, copy the Phoenix.json and REVLib.json file URLs from the 
+Once you’ve created the new project, use the WPILib Vendor Dependencies management tab in WPILib (the bottom side button below version control), to add in all vendordeps listed in the 
 
-[Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps) 
-page and install them using the vendor library in WPILib. Then, copy the following files from 
+[vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps)
+page. For any vendordeps that aren't in the manager, you will need to search for them online. Always be sure to install the LATEST version of these.
+
+ Then, copy the following files from 
 [here](https://github.com/Decatur-High-GlobalDynamics/FRC-Showbot/tree/master/src/main/java/frc/robot) 
 into the src/main/java/frc/robot folder. Just download them and drop them into your project folder
 * ITeamTalon.java

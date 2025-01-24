@@ -40,6 +40,20 @@ After setting your configurations, apply them to the motors with the command ```
         climberMotorLeft.getConfigurator().apply(talonFXConfigs);
         climberMotorRight.getConfigurator().apply(talonFXConfigs);
 ```
+## Control Requests
+
+Control Requests represent the output of a device.
+The control mode (Motion Magic etc.) of the control request changes how the output is used and the control output type changes what the output is. (?)
+They can be set using the `setControl()` method on the device object.
+here is `setControl()` used to set a motor to `MotionMagicDutyCycle`
+
+```
+        motorControlRequest = new MotionMagicDutyCycle(position);
+        MotorLeft.setControl(motorControlRequest);
+```
+
+Some common control requests used are `MotionMagicDutyCycle` and 'MotionMagicVoltage'
+
 ## Control Output Types
 
 Basic [Control Type](https://v6.docs.ctr-electronics.com/en/latest/docs/api-reference/device-specific/talonfx/talonfx-control-intro.html) overview
@@ -51,4 +65,3 @@ A DutyCycle control request outputs a proportion of the supply voltage, which ty
 
 ### Voltage
 A Voltage control request directly controls the output voltage of the motor. It is capped by the supply voltage to the device, but it is typically unaffected, resulting in more stable and reproducible behavior than a DutyCycle control request.
-

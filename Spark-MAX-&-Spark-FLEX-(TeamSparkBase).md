@@ -1,10 +1,16 @@
 # Spark MAX & Spark FLEX (TeamSparkBase)
-## This article is outdated. Please refer to [here](https://docs.revrobotics.com/revlib/24-to-25) until we delegate someone to update this page.
+## If you don't see a method for the motors, check [here](https://docs.revrobotics.com/revlib/24-to-25).
 
 - NEO
 
-| Voltage Compensation | motor.enableVoltageCompensation(double voltage); |
+## Types of Common Configurators:
+### SparkMax
+Initialized in the constructor via
+```java
+private SparkMax exampleMotor;
+```
+**Uses:**
+| Inititializing the motor | exampleMotor = new SparkMax(Ports.EXAMPLE_MOTOR, MotorType.kBrushless);|
 | --- | --- |
-| Invert | motor.setInverted(boolean isInverted); |
-| Follow | motor.follow(CANSparkMax motor2, boolean following); |
-| Set Power | motor.set(double power, String reason); |
+We typically only use brushless motors as of 2025, but technically, there also are brushed motors.
+

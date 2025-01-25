@@ -1,7 +1,12 @@
 # Spark MAX & Spark FLEX (TeamSparkBase)
 ## Click [here](https://docs.revrobotics.com/revlib/24-to-25) for full SparkMAX/SparkFlex documentation.
+This documentation is for motors created by REV Robotics, including, but not limited to:
+- The NEO 550 Brushless Motor
+- The Spark Max Motor
+- The Core Hex Motor
+- The HD Hex Motor
+- The Spark Flex Motor
 
-- NEO
 
 To initialize a SparkMax, put
 ```java
@@ -29,9 +34,25 @@ exampleController = exampleMotor.getClosedLoopController();
 * Setting the motor velocity like
 ```java
 this.desiredVelocity = velocity;
-        exampleController.setReference(velocity, SparkBase.ControlType.kVelocity);
+        exampleController.setReference(value, SparkBase.ControlType.kControlType);
 ```
-* other uses detailed [here](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkclosedloopcontroller)
+The Control Types are as follows:
+* kCurrent
+* kDutyCycle
+* kMAXMotionPositionControl
+* kMAXMotionVelocityControl
+* kPosition
+* kVelocity
+* kVoltage
+
+
+and the value parameter is a value that sets a reference the motor tries to go to based on control type. For basic duty cycle control this should be a value between -1 and 1.
+Otherwise: 
+* Voltage Control: Voltage (volts) 
+* Velocity Control: Velocity (RPM) 
+* Position Control: Position (Rotations) 
+* Current Control: Current (Amps)
+* other uses and information about detailed [here](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkclosedloopcontroller)
 
 ### SparkMaxConfig
 Initialized in the constructor via

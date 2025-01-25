@@ -1,5 +1,6 @@
 # What is PhotonVision
 
+[PhotonVision Docs](https://docs.photonvision.org/en/latest/)
 * This year (2025) we used Arducam Cameras
 
 PhotonVision is a vision processing solution for FRC. This is the software that we use to detect AprilTags.
@@ -13,6 +14,8 @@ PhotonVision is a vision processing solution for FRC. This is the software that 
 3. Save Settings: Ensure that you save the settings after selecting the appropriate camera model for each device.
 
 # Camera Calibration
+
+[Camera Calibration Docs](https://docs.photonvision.org/en/latest/docs/calibration/calibration.html#calibrating-your-camera)
 
 * If you are not using 3D mode, calibration is not necessary but can still help, however, we do use 3D mode so you should always calibrate.
 

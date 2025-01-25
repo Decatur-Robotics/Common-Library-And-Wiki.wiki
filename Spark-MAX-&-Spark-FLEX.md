@@ -47,7 +47,7 @@ The Control Types are as follows:
 * kVoltage
 
 
-and the value parameter is a value that sets a reference the motor tries to go to based on control type. For basic duty cycle control this should be a value between -1 and 1.
+The Two MAXMotion control types are for closed loop control, which is for when we feed data back into our program to adapt to situations, and the value parameter is a value that sets a reference the motor tries to go to based on control type. For basic duty cycle control this should be a value between -1 and 1.
 Otherwise: 
 * Voltage Control: Voltage (volts) 
 * Velocity Control: Velocity (RPM) 

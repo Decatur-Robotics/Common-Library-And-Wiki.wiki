@@ -27,6 +27,7 @@
 * [Showbot Requirements](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Showbot-Requirements)
 * [Autonomous](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Autonomous)
 * [Calling a Command Based on a Button Press](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Calling-a-Command-Based-on-Button-Press)
+* [CAN](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/CAN-bus)
 * [Clearing Sticky Faults](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Clearing-Sticky-Faults)
 * [Current Limits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Current-Limits)
 * [PID Config and Usage](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/PID-Configuration-and-Usage)

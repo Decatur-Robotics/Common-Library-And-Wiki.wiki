@@ -2,10 +2,11 @@
 ## Click [here](https://docs.revrobotics.com/revlib/24-to-25) for full SparkMAX/SparkFlex documentation.
 This documentation is for motors created by REV Robotics, including, but not limited to:
 - The NEO 550 Brushless Motor
-- The Spark Max Motor
 - The Core Hex Motor
 - The HD Hex Motor
-- The Spark Flex Motor
+
+
+The code below is used to configure the SparkMax/SparkFlex configurator objects, and it should be kept in mind that SparkMax and SparkFlex are the names of the motor objects, not the motors themselves.
 
 
 To initialize a SparkMax, put

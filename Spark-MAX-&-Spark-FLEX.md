@@ -6,7 +6,7 @@ This documentation is for motors created by REV Robotics, including, but not lim
 - The HD Hex Motor
 
 
-The code below is used to configure the SparkMax/SparkFlex configurator objects, and it should be kept in mind that SparkMax and SparkFlex are the names of the motor objects, not the motors themselves.
+The code below is used to configure the SparkMax/SparkFlex configurator objects, and it should be kept in mind that SparkMax and SparkFlex are the names of the motor controllers, not the motors themselves.
 
 
 To initialize a SparkMax, put

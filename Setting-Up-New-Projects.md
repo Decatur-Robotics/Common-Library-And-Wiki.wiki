@@ -1,25 +1,4 @@
-# # Setting Up New Projects
-
-Previously, making a new project involved making an empty template, copying several files from older projects, and asking veterans for a lot of help. With the Common Library, we hope to resolve these issues by streamlining the process as much as possible. 
-
-To make a new project with Common Lib, fork the [Common Library repository](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki) 
-by clicking "make a new fork" under the dropdown menu. 
-* Set the owner to "Decatur-High-GlobalDynamics"
-* The name depends on what this repo is for, for competition robots stick to the naming scheme "FRC-[year]-Team-4026"
-* select the "Copy the main branch only" option. You don't need other branches in your new project
-* [clone](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms) the repo to your computer to start development
-
-Once the repo is open in WPILib, refer to the [PUTLINKHERE] Common Lib Guide to see what modules you need to copy, or other adjustments made specifically for your project.
-
-All necessary files should be present in the project, since you forked off the master repo with all of them. If you seem to be missing an import, check your vendor libraries and the files in the "core" folder. You should have the following:
-* ITeamTalon.java
-* PidParameters.java
-* Scalar.java
-* TeamSparkMAX.java
-* TeamTalonFX.java
-* TeamUtils.java
-
-NOTE: You most likely want to use the Common Library to make your new project, but if for some reason you need a blank project, follow the alternative steps below.
+Note: We are currently using Blank project Creation. The "Setting Up New Projects" section is outdated and was used in previous years because the forking of repositories made a mess.
 
 # Blank Project Creation
 
@@ -48,3 +27,24 @@ into the src/main/java/frc/robot folder. Just download them and drop them into y
 * TeamTalonFX.java
 
 Once you’ve copied over the files, publish the project to GitHub (in the version control tab) . Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.
+
+# # Setting Up New Projects
+
+Previously, making a new project involved making an empty template, copying several files from older projects, and asking veterans for a lot of help. With the Common Library, we hope to resolve these issues by streamlining the process as much as possible. 
+
+To make a new project with Common Lib, fork the [Common Library repository](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki) 
+by clicking "make a new fork" under the dropdown menu. 
+* Set the owner to "Decatur-High-GlobalDynamics"
+* The name depends on what this repo is for, for competition robots stick to the naming scheme "FRC-[year]-Team-4026"
+* select the "Copy the main branch only" option. You don't need other branches in your new project
+* [clone](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms) the repo to your computer to start development
+
+Once the repo is open in WPILib, refer to the [PUTLINKHERE] Common Lib Guide to see what modules you need to copy, or other adjustments made specifically for your project.
+
+All necessary files should be present in the project, since you forked off the master repo with all of them. If you seem to be missing an import, check your vendor libraries and the files in the "core" folder. You should have the following:
+* ITeamTalon.java
+* PidParameters.java
+* Scalar.java
+* TeamSparkMAX.java
+* TeamTalonFX.java
+* TeamUtils.java

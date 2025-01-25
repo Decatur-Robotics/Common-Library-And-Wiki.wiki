@@ -1,4 +1,4 @@
-Note: We are currently using Blank project Creation. The "Setting Up New Projects" section is outdated and was used in previous years because the forking of repositories made a mess.
+Note: We are currently using Blank project Creation. The "Forking From Common Library" section is outdated and was used in previous years.
 
 # Blank Project Creation
 
@@ -28,7 +28,7 @@ into the src/main/java/frc/robot folder. Just download them and drop them into y
 
 Once you’ve copied over the files, publish the project to GitHub (in the version control tab) . Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.
 
-# # Setting Up New Projects
+# Forking From Common Library
 
 Previously, making a new project involved making an empty template, copying several files from older projects, and asking veterans for a lot of help. With the Common Library, we hope to resolve these issues by streamlining the process as much as possible. 
 

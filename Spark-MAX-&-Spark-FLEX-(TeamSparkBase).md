@@ -33,4 +33,19 @@ this.desiredVelocity = velocity;
 ```
 * other uses detailed [here](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkclosedloopcontroller)
 
+### TalonFXConfigurations
+Initialized in the constructor via
+```java
+SparkMaxConfig exampleConfig = new SparkMaxConfig();
+```
 
+***Important:***
+
+If you are setting a follower for a motor, two separate configs are required, with the follower having the .follow command listed below
+
+**Uses:**
+* Setting a motor to follow another motor
+```java
+this.desiredVelocity = velocity;
+        exampleController.setReference(velocity, SparkBase.ControlType.kVelocity);
+```

@@ -1,5 +1,5 @@
 # Spark MAX & Spark FLEX (TeamSparkBase)
-## If you don't see a method for the motors, check [here](https://docs.revrobotics.com/revlib/24-to-25).
+## Click [here](https://docs.revrobotics.com/revlib/24-to-25) for full SparkMAX/SparkFlex documentation.
 
 - NEO
 
@@ -33,7 +33,7 @@ this.desiredVelocity = velocity;
 ```
 * other uses detailed [here](https://codedocs.revrobotics.com/java/com/revrobotics/spark/sparkclosedloopcontroller)
 
-### TalonFXConfigurations
+### SparkMaxConfig
 Initialized in the constructor via
 ```java
 SparkMaxConfig exampleConfig = new SparkMaxConfig();
@@ -46,6 +46,25 @@ If you are setting a follower for a motor, two separate configs are required, wi
 **Uses:**
 * Setting a motor to follow another motor
 ```java
-this.desiredVelocity = velocity;
-        exampleController.setReference(velocity, SparkBase.ControlType.kVelocity);
+exampleFollowerConfig.follow(exampleMotorLeader.getDeviceId());
 ```
+* Setting what the motor does when you stop providing input to the motor (either brakes or coasts on momentum)
+```java
+exampleConfig.idleMode(IdleMode.kBrake); or exampleConfig.idleMode(IdleMode.kCoast);
+```
+* Setting a smart current limit, which is how much, in amps, that can pass through the motor controller at a time.
+```java
+exampleConfig.smartCurrentLimit(exampleConstants.EXAMPLE_CURRENT_LIMIT);
+```
+* Setting the P, I, D, and FeedForward values for the motor (PID is detailed more [here](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/PID-Configuration-and-Usage))
+```java
+ exampleConfig.closedLoop.pidf(exampleConstants.EXAMPLE_KP, exampleConstants.EXAMPLE_KI, exampleConstants.EXAMPLE_KD, exampleConstants.EXAMPLE_KFF);
+```
+### Once you've set the configs using your SparkMaxConfig object, you'll need to apply the configurations to your SparkMax motor object by using the code:
+```java
+exampleMotor.configure(exampleConfig, SparkBase.ResetMode.kResetSafeParameters, SparkBase.PersistMode.kPersistParameters);
+```
+Breakdown of above code: 
+* exampleConfig: the SparkMaxConfig object you configured
+* SparkBase.ResetMode: Whether you reset the parameters on configure, following with .kResetSafeParameters as shown above will reset the parameters, while following with .kNoResetSafeParameters will not.
+* SparkBase.PersistMode: whether you want your parameters to persist in the case of a power cycle, which is a reboot. Following the method with .kPersistParameters will save the parameters for the next power cycle, and .kNoPersistParameters makes the current configuration not persist through a power cycle and should only be used when setting a temporary config.

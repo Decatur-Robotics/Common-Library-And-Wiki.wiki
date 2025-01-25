@@ -23,3 +23,6 @@ Placeholder text here
 
 # Branches, Merging & Version Control
 Branches and version control are cool 😎😎😎
+
+#Follow
+Means that the follower motor or motors will mirror the output of the leader motor

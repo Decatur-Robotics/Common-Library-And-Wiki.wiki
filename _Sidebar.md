@@ -11,7 +11,7 @@
 * [General Setup](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setup-and-General-Terms)
 * [Branching System](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Branching)
 * [How to Create Pull Requests](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Create-Pull-Requests-on-GitHub)
-* [How to Switch Branches](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/How-to-Switch-Branches)
+* [How to Switch Branches](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/How-to-Switch-and-Create-Branches)
 * [Code Reviews](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Code-Reviews)
 * [Reverting Commits](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Revert-to-Previous-Github-Commit)
 * [Singleton Pattern](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Singleton-Pattern)

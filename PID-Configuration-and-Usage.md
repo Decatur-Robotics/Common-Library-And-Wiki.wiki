@@ -26,15 +26,14 @@ Before jumping into using PID or other advanced motion control, we need to clari
 
 ## REVLib
 ### Configs and values involved
-
-The REV library includes support for REV hardware, such as SparkMAXes and SparkFlexes. To configure and use PID, you must create a `SparkPIDController` object and config its P, I, and D, along with another optional variable, **FF**, corresponding to "FeedForward". This extra value is taken into account directly into PID calculations, so it directly affects your motor's movement to some place. This object is directly related to a specific motor, so running methods on it will affect the motor. 
+> **Really Sparks your imagination to the MAX**
+The REV library includes support for REV hardware, such as SparkMAXes and SparkFlexes. To configure and use PID, you must create a `SparkMaxConfig ;` object and config its P, I, and D, along with another optional variable, **FF**, corresponding to "FeedForward". This extra value is taken into account directly into PID calculations, so it directly affects your motor's movement to some place. This object is directly related to a specific motor, so running methods on it will affect the motor. 
 ```java 
-private SparkPIDController pidController = sparkMaxMotor.getPIDController();
+SparkMaxConfig sparkMaxConfig = new SparkMaxConfig();
 
-pidController.setP(valueToSet, pidSlotID);
-pidController.setI(valueToSet, pidSlotID);
-pidController.setD(valueToSet, pidSlotID);
-pidController.setFF(valueToSet, pidSlotID);
+sparkMaxConfig.closedLoop.pidf(sparkConstants.SPARK_KP, sparkConstants.SPARK_KI, sparkConstants.SPARK_KD, sparkConstants.SPARK_KFF);
+
+//once you've set up the configs with SparkMaxConfig, use the below as a example for how to apply it to the motor
 ```
 Note that `pidSlotID` refers to the slot of PID values these values get assigned to on the motor controller. Each motor controller has several slots where these values can be stored, starting at slot 0;
 ### Running PID-based motion control on a motor

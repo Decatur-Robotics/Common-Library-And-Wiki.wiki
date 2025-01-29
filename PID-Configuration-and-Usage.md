@@ -27,6 +27,7 @@ Before jumping into using PID or other advanced motion control, we need to clari
 ## REVLib
 ### Configs and values involved
 > **Really Sparks your imagination to the MAX**
+
 The REV library includes support for REV hardware, such as SparkMAXes and SparkFlexes. To configure and use PID, you must create a `SparkMaxConfig ;` object and config its P, I, and D, along with another optional variable, **FF**, corresponding to "FeedForward". This extra value is taken into account directly into PID calculations, so it directly affects your motor's movement to some place. This object is directly related to a specific motor, so running methods on it will affect the motor. 
 ```java 
 SparkMaxConfig sparkMaxConfig = new SparkMaxConfig();
@@ -34,8 +35,11 @@ SparkMaxConfig sparkMaxConfig = new SparkMaxConfig();
 sparkMaxConfig.closedLoop.pidf(sparkConstants.SPARK_KP, sparkConstants.SPARK_KI, sparkConstants.SPARK_KD, sparkConstants.SPARK_KFF);
 
 //once you've set up the configs with SparkMaxConfig, use the below as a example for how to apply it to the motor
+sparkMaxMotor.configure(sparkMaxConfig, SparkBase.ResetMode.kResetSafeParameters, SparkBase.PersistMode.kPersistParameters);
 ```
-Note that `pidSlotID` refers to the slot of PID values these values get assigned to on the motor controller. Each motor controller has several slots where these values can be stored, starting at slot 0;
+* ResetMode and PersistMode are expanded upon [here](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Spark-MAX-&-Spark-FLEX), but here they are used as placeholders;
+
+Note that the pidf command configures the motor object, and must be paired with the .configure method to apply P, I, D, and FF to the motor. Also, these configs are stored on a virtual "slot" on the motor controller. Each motor controller has several slots where these values can be stored, starting at slot 0;
 ### Running PID-based motion control on a motor
 We use the `setReference(double value, ControlType ctrl, int pidSlot)` method to set both the motor output type and the reference value for PID calculations to reach for the motor, along with the PID slot being used. 
 <br>

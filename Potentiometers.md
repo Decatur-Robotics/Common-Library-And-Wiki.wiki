@@ -4,7 +4,7 @@ In WPIlib there is an `AnalogPotentiometer` class, this class handles re-scaling
 
 To get these values, simply call the `get` command for the sensor.
 
-An example of intilizing this command is: 
+An example of intializing this command is: 
 
 ```Java
 // Initializes an AnalogPotentiometer on analog port 0

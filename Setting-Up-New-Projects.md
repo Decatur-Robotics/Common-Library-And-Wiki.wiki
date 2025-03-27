@@ -27,7 +27,9 @@ into the src/main/java/frc/robot folder. Just download them and drop them into y
 * TeamSparkMAX.java
 * TeamTalonFX.java
 
-Once you’ve copied over the files, publish the project to GitHub (in the version control tab) . Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository.
+Once you’ve copied over the files, publish the project to GitHub (in the version control tab) from GitHub Desktop. Make sure to select Global Dynamics as the owning organization. Add a Dev branch based on the main branch. Then have the other team members clone the repository. 
+![Publishing From GitHub Desktop](https://docs.github.com/assets/cb-54091/mw-1440/images/help/desktop/publish-repository.webp)
+### Do This After Making a Blank Project in WPILib ###
 
 # Forking From Common Library
 

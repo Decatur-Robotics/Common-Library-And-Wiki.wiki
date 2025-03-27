@@ -9,6 +9,7 @@ Note: We are currently using Blank project Creation. The "Forking From Common Li
 5. select a base folder (where the project will live on your computer), and name the project
 6. put in "4026" as the team number
 7. Click "Generate Project" and open it in a new window
+!["New Project Creator"](https://docs.wpilib.org/en/stable/_images/new-project-creator-configured.png)
 <br>
 Once you’ve created the new project, use the WPILib Vendor Dependencies management tab in WPILib (the bottom side button below version control), to add in all vendordeps listed in the 
 

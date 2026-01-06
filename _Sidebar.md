@@ -59,8 +59,8 @@
 * [Network Tables](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/NetworkTables)
 * [List of Network Tables (2023)](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/List-of-Tables)
 ### Advantage Kit
-https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Advantage-Kit-IO 
-***
+*[Advantage Kit IO](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Advantage-Kit-IO)
+
 ## Gearbox
 * [Getting Started](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Gearbox-Getting-Started)
 * [Accessing the Database (APIs)](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Gearbox-Interacting-with-the-Databse)

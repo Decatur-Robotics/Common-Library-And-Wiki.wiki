@@ -1,7 +1,7 @@
 # TalonFX Phoenix6 Documentation
 This is where you find basic documentation for the Phoenix 6 API. The official website for API documentation can be found at [this link](https://v6.docs.ctr-electronics.com/en/latest/docs/api-reference/api-usage/index.html), and the full phoenix 6 documentation can be found at [this link](https://api.ctr-electronics.com/phoenix6/release/java/).
 ## Overview
-Phoenix 6 CTRE API is CTRE's newest (as of january 16th, 2025) motor interface for their TalonFX motors. On this page you will find examples of how to configure a TalonFX motor, examples of control requests, and the difference between the two control output types we use for TalonFX.
+Phoenix 6 CTRE API is CTRE's newest (as of November 10th, 2026) motor interface for their TalonFX motors. On this page you will find examples of how to configure a TalonFX motor, examples of control requests, and the difference between the two control output types we use for TalonFX.
 ## Configuring a TalonFX Motor
 TalonFX motors are configured using a TalonFXConfiguration object, which then can be used to configure the motor. It is important to note that the TalonFXConfiguration class must be imported for the object to work correctly, and if TalonFXConfiguration isn't imported, you can import the class at the top of the file with the line of code
 ```latex
@@ -12,7 +12,12 @@ Below is a example of how you could set up a TalonFXConfiguration object:
 ```java
 public ClimberSubsystem() {
        
-       TalonFXConfiguration talonFXConfigs = new TalonFXConfiguration();
+       private TalonFXConfiguration talonFXConfigs = new TalonFXConfiguration()
+       .withCurrentLimits(new CurrentLimitsConfigs().withSupplyCurrentLimit(ClimberConstants.CLIMBER_CURRENT_LIMIT));
+       
+       // This demonstrates a configuration that necessitates current limits for its motors, 
+       // note that the additional code after "TalonFXConfiguration()" isn't needed if not setting up current limits,
+       // and is included as an example of how to add additional starting parameters to the configuration. 
 ```
 With the configuration object set up, you can configure various things related to multiple motors with one object, below are some examples of the config object being used:
 ```java
@@ -24,6 +29,8 @@ With the configuration object set up, you can configure various things related t
         talonFXConfigs.MotionMagic.MotionMagicJerk = ExampleConstants.MOTION_MAGIC_JERK;
 
 ```
+Alternatively, you can also use this method of applying 
+<br>
 Using the config object is also how you set PID configs for the motors, and speed, velocity, and acceleration values, like so:
 ```java
 Slot0Configs slot0Configs = talonFXConfigs.Slot0;

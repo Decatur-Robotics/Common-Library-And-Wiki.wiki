@@ -20,6 +20,8 @@
 ## Robot Code
 ### WPILib
 * [Software Installations](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Installing-Necessary-Software)
+* [Software Un-Installations](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/How-to-uninstall-(delete)-wpilib-vscode#things-to-do-first)
+* [Getting Copilot (FOR FREE! 🔥🔥🔥)](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/How-to-get-GitHub-Copilot-(FOR-FREE!!!))
 * [Necessary IntelliJ Plugins](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/IntelliJ-Plugins)
 * [Vendordeps](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vendordeps)
 * [Setting Up New Projects](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Setting-Up-New-Projects)
@@ -49,6 +51,7 @@
 * [Potentiometers](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Potentiometers)
 * [Limit Switches](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Limit-Switches)
 * [Analog Gyro](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Analog-gyro)
+* [Encoders](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/Encoders)
 
 ### [Vision](https://github.com/Decatur-High-GlobalDynamics/Common-Library-And-Wiki/wiki/Vision)
 * [PhotonVision](https://github.com/Decatur-Robotics/Common-Library-And-Wiki/wiki/PhotonVision)
